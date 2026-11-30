@@ -22,7 +22,7 @@ Open a month to browse. The latest month is expanded.
 ### 2026
 
 <details open>
-<summary><strong>2026.11 · 63 papers</strong></summary>
+<summary><strong>2026.11 · 64 papers</strong></summary>
 
 | Paper | Publication | Links |
 | :--- | :--- | :--- |
@@ -62,6 +62,7 @@ Open a month to browse. The latest month is expanded.
 | <a href="https://arxiv.org/pdf/2611.29590">KernelShift: Benchmarking Kernel Optimization Across Evolving Hardware</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2611.29590) · [Note](content/papers/kernelshift/index.md) · [Code](https://github.com/cmu-l3/kernel-shift) |
 | <a href="https://arxiv.org/pdf/2611.02028">LARK: Lean-Assisted Reasoning for LLM-Generated GPU Kernels</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2611.02028) · [Note](content/papers/lark/index.md) |
 | <a href="https://arxiv.org/pdf/2611.32384">Can AI Design a Better nnU-Net? A Hypothesis-Driven Architecture Discovery Loop from Failures to Design Rules</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2611.32384) · [Note](content/papers/nnunet-discovery/index.md) |
+| <a href="https://www.sciencedirect.com/science/article/pii/S0009250926023845/pdfft">Large language model-driven adaptive large neighborhood search for designing large-scale heat exchanger networks</a> | Chemical Engineering Science 2026 | [Paper PDF](https://www.sciencedirect.com/science/article/pii/S0009250926023845/pdfft) · [Note](content/papers/lelmin/index.md) |
 | <a href="https://arxiv.org/pdf/2611.13872">LongTails: Automated Research in Optimization</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2611.13872) · [Note](content/papers/longtails/index.md) · [Code](https://github.com/k3nfalt/longtails) |
 | <a href="https://arxiv.org/pdf/2611.17068">Discovering Effective Agent Memory Designs through Program Evolution</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2611.17068) · [Note](content/papers/mape/index.md) · [Code](https://github.com/ash-ding/MAPE) |
 | <a href="https://arxiv.org/pdf/2611.33119">MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2611.33119) · [Note](content/papers/metaforge/index.md) |
@@ -93,7 +94,7 @@ Open a month to browse. The latest month is expanded.
 </details>
 
 <details>
-<summary><strong>2026.10 · 79 papers</strong></summary>
+<summary><strong>2026.10 · 80 papers</strong></summary>
 
 | Paper | Publication | Links |
 | :--- | :--- | :--- |
@@ -141,6 +142,7 @@ Open a month to browse. The latest month is expanded.
 | <a href="https://arxiv.org/pdf/2610.17370">HarnessTTT: Learn to Optimize Harness at Test-Time for Scientific Discovery</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2610.17370) · [Note](content/papers/harnessttt/index.md) · [Code](https://github.com/SaFo-Lab/HarnessTTT) |
 | <a href="https://arxiv.org/pdf/2610.40023">HEMO: Harness Self-Evolution for Multi-Objective Combinatorial Optimization</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2610.40023) · [Note](content/papers/hemo/index.md) |
 | <a href="https://arxiv.org/pdf/2610.38407">Holistic Diversity Management in LLM-Guided Evolutionary Search</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2610.38407) · [Note](content/papers/holidivevolve/index.md) |
+| <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11755706">Large Language Models in Evolutionary Computation: A New Perspective Based on Integration Levels Within the Evolutionary Loop</a> | IEEE TSMC Systems 2026 | [Paper PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11755706) · [Note](content/papers/evo-loop-survey/index.md) |
 | <a href="https://arxiv.org/pdf/2610.13194">JANUS: Enhancing Long-Horizon Autonomous Research with Co-Evolving World Models</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2610.13194) · [Note](content/papers/janus-world/index.md) · [Code](https://github.com/bilemond/JANUS) |
 | <a href="https://arxiv.org/pdf/2610.36434">JustGoal: With Only a Goal, the AI Baseline Is Above the Expert Kernels</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2610.36434) · [Note](content/papers/justgoal/index.md) |
 | <a href="https://arxiv.org/pdf/2610.10394">Kernel Autoresearch for Open-Ended Model Discovery</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2610.10394) · [Note](content/papers/kernaut/index.md) · [Code](https://github.com/richardcsuwandi/kernaut) |

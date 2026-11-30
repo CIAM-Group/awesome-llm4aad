@@ -2818,3 +2818,37 @@ relations:
       Mutation Dynamics accepts every valid edit to measure structural attractors without fitness
       selection. Verifier Noise calibrates unselected mutation walks and then studies how noisy
       acceptance changes executed program quality, separating proposer drift from selection effects.
+  - from: g-lns
+    to: lelmin
+    type: contrasts
+    dimension: design-object
+    description: >-
+      G-LNS co-evolves executable destroy and repair operators and scores their pairwise performance.
+      LELMIN instead evolves match-ranking code used by a fixed, physically filtered repair
+      portfolio and a continuous NLP solver, exposing a narrower interface for mixed
+      discrete-continuous search.
+  - from: eoh-s
+    to: evo-loop-survey
+    type: contextualizes
+    dimension: design-object
+    description: >-
+      The survey uses EoH-S to distinguish heuristic evolution with set-level complementary coverage
+      from optimizing a single average-score winner. Instance-wise performance and complementary set
+      selection make the evolutionary target more than an individual heuristic.
+  - from: reevo
+    to: evo-loop-survey
+    type: contextualizes
+    dimension: feedback
+    description: >-
+      The survey analyzes ReEvo's pairwise short-term comparisons and accumulated long-term reflections
+      as feedback that steers later crossover and elite mutation. This grounds its distinction between
+      ordinary fitness selection and reflective search control.
+  - from: dgm
+    to: evo-loop-survey
+    type: contextualizes
+    dimension: design-object
+    description: >-
+      The survey uses DGM to explain agents themselves as evolutionary artifacts. DGM modifies
+      coding-agent repositories and branches through an archive, while its outer archive maintenance
+      and parent selection remain fixed. The distinction identifies what agentic evolution actually
+      changes.
