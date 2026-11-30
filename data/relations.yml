@@ -2273,3 +2273,548 @@ relations:
       analytical circuit-path, area and power estimates, while CACHEFORGE emphasizes
       simulator performance and metadata-capacity budgets. The comparison concerns
       what hardware cost the search can observe, not shared code or universal superiority.
+  - from: eoh
+    to: roco
+    type: extends
+    dimension: search
+    description: >-
+      RoCo explicitly preserves EoH's thought-and-code population and execution-based selection,
+      adding explorer, exploiter, critic and integrator roles, collaborative proposals and
+      role-specific memory-guided elite mutation.
+  - from: cvar-rmd
+    to: tailor
+    type: contrasts
+    dimension: feedback
+    description: >-
+      CVaR-RMD ranks generated programs by empirical tail loss within evolution. TAILOR scores paired
+      differences against a fixed baseline and separately certifies a frozen candidate on independent
+      workloads. The distinction is risk-sensitive search fitness versus statistical evidence of
+      improvement, not direct inheritance.
+  - from: agentssl
+    to: dive
+    type: contrasts
+    dimension: feedback
+    description: >-
+      AgentSSL separates oracle program quality from practical selection under weak or unlabeled
+      feedback. DiVE uses labeled practice scores for strict incumbent replacement before separate
+      test evaluation. The comparison exposes how reliable candidate ranking, rather than candidate
+      generation alone, controls the benefit of program search.
+  - from: epi
+    to: pyrua-real
+    type: contrasts
+    dimension: search
+    description: >-
+      Épi separates independent advice on research direction from fixed artifact verification.
+      PyRUA-REAL's reviewer case instead inserts code approval before physical trials and documents
+      the resulting delay in obtaining execution evidence. This distinguishes strategic review from a
+      blocking approval role without claiming a universal benefit or harm from extra agents.
+  - from: recrsi
+    to: nnunet-discovery
+    type: contrasts
+    dimension: feedback
+    description: >-
+      RecRSI reuses failed hypotheses to compose new recommender mechanisms. The nnU-Net discovery
+      loop instead fixes the outer training recipe and tests subgroup predictions with matched
+      controls to derive conditional architecture rules. Both retain failure evidence, but differ in
+      what is required before promoting it into reusable design knowledge.
+  - from: shinkaevolve
+    to: evomaestro
+    type: extends
+    dimension: feedback
+    description: >-
+      EvoMaestro builds on ShinkaEvolve with code-grounded interpretation and expert Suggest, Merge
+      and Ban actions during evolution. It also adds review-priority flags that affect interface
+      attention rather than program fitness or automatic selection.
+  - from: tgr-evodag
+    to: recrsi
+    type: contrasts
+    dimension: feedback
+    description: >-
+      TGR-EvoDAG retains regressed upstream recommender branches and schedules downstream adaptation.
+      RecRSI separates the unsuccessful hypothesis used as evidence from the earlier program used as a
+      construction reference. They offer distinct ways to reuse experiments whose immediate scores do
+      not improve the incumbent.
+  - from: recrsi
+    to: dualevolve
+    type: contrasts
+    dimension: feedback
+    description: >-
+      RecRSI updates mechanism hypotheses and experimental evidence under a fixed role-coverage
+      selector. DualEvolve also edits harness and skill rules, using next-round process quality to
+      choose future orchestration actions while leaving task admission fixed.
+  - from: comrsi
+    to: wisi
+    type: contrasts
+    dimension: design-object
+    description: >-
+      To reduce communication cost while retaining task quality, ComRSI changes learned transmitter
+      and receiver code and retrains the resulting representation. WiSI keeps perception services
+      fixed and changes upload payloads, query timing and fallback logic in the agent program. The
+      contrast is the editable communication layer, not method inheritance.
+  - from: shinkaevolve
+    to: dive
+    type: contrasts
+    dimension: search
+    description: >-
+      ShinkaEvolve uses past improvement rewards to select one proposer through a bandit. DiVE instead
+      evaluates every small-model proposer from the same incumbent and shares the winning code and
+      notes, trading more evaluations per round for direct competition and immediate cross-model
+      reuse.
+  - from: funsearch
+    to: ballad
+    type: extends
+    dimension: search
+    description: >-
+      BALLAD preserves FunSearch's parent-conditioned proposal and evaluation loop while replacing the
+      fixed generator with upper-tail, lineage-aware model routing.
+  - from: shinkaevolve
+    to: ballad
+    type: contrasts
+    dimension: search
+    description: >-
+      ShinkaEvolve updates model selection from immediate improvement over a parent baseline, whereas
+      BALLAD combines upper-tail candidate scores with delayed credit through the program genealogy.
+  - from: simpleevol
+    to: autoseco
+    type: contrasts
+    dimension: feedback
+    description: >-
+      SimpleEvol compresses execution history to guide the current heuristic search, whereas AutoSECO
+      evolves general development instructions and tests their transfer through fresh complete-solver
+      construction.
+  - from: shinkaevolve
+    to: swarmevolve
+    type: contrasts
+    dimension: search
+    description: >-
+      ShinkaEvolve rejects near-duplicate code after generation using embeddings and an LLM judge,
+      whereas SwarmEvolve selects diverse latent reasoning trajectories before decoding a program from
+      their combined KV caches.
+  - from: shinkaevolve
+    to: evotrias
+    type: contextualizes
+    dimension: search
+    description: >-
+      EvoTrias analyzes ShinkaEvolve's archive-aware sampling and novelty control as
+      controller-centered governance, then studies separating such cross-round control from autonomous
+      program construction and private judgment.
+  - from: lean-runtime
+    to: longtails
+    type: contextualizes
+    dimension: feedback
+    description: >-
+      LongTails places staged Lean-verified evolutionary-algorithm runtime design within a broader
+      specification-driven approach that searches oracle-complexity guarantees across numerical
+      optimization and monotone problems.
+  - from: longtails
+    to: autoassumption
+    type: contrasts
+    dimension: design-object
+    description: >-
+      LongTails keeps the formal problem Setup fixed while improving a proved oracle-complexity bound.
+      AutoAssumption instead edits an internal algorithm assumption and re-proves dependent claims
+      while retaining the field-level problem contract, then evaluates the resulting implementation
+      empirically.
+  - from: token-synthesis
+    to: autoassumption
+    type: contrasts
+    dimension: feedback
+    description: >-
+      Token-level symbolic synthesis prunes partial programs with cached counterexamples, whereas
+      AutoAssumption constrains conceptual edits through proof dependencies before ranking valid
+      implementations empirically.
+  - from: funsearch
+    to: evoscore
+    type: adapts
+    dimension: design-object
+    description: >-
+      EvoScore adapts FunSearch's island-based program evolution to geometric placement scores over a
+      shared candidate set, then chooses deployment rules against classical seeds on separate
+      validation episodes.
+  - from: erdr
+    to: evoscore
+    type: contrasts
+    dimension: feedback
+    description: >-
+      ERDR repeatedly uses validation groups for survivor selection and penalizes runtime risk,
+      whereas EvoScore reserves validation for final selection between evolved programs and classical
+      incumbents.
+  - from: vrpagent
+    to: delegate-vrp
+    type: contrasts
+    dimension: design-object
+    description: >-
+      VRPAgent co-evolves customer removal and reinsertion ordering, whereas the delegation study
+      fixes a full repair solver and evolves construction and ranking of whole-route subproblems.
+  - from: meoh
+    to: erdr
+    type: adapts
+    dimension: search
+    description: >-
+      ERDR reuses MEoH's dominance-dissimilarity ranking for survivor selection, adding
+      validation-based runtime variability and tail-cost objectives for dynamic route re-solving.
+  - from: agent-jssp
+    to: autoseco
+    type: contrasts
+    dimension: feedback
+    description: >-
+      The job-shop study accumulates experience in executable solvers and their improvement campaigns,
+      whereas AutoSECO evolves development instructions and evaluates them by rebuilding solvers in
+      fresh runs.
+  - from: cliffsearch
+    to: sailsearch
+    type: contextualizes
+    dimension: feedback
+    description: >-
+      SailSearch examines the joint use of theoretical explanations, code and experimental evidence
+      through human-guided research episodes, complementing CliffSearch's automated reviewer-gated
+      evolution of structured scientific artifacts.
+  - from: automanifold
+    to: pde-metasolvers
+    type: contrasts
+    dimension: search
+    description: >-
+      AutoManifold conditions algorithm synthesis and refinement on a user-selected embedding
+      priority. The PDE meta-solver system instead preserves a six-objective nondominated archive and
+      applies user preferences when choosing the final solver. They place preference selection before
+      and after the main search respectively.
+  - from: alphaevolve
+    to: sega
+    type: adapts
+    dimension: scope
+    description: >-
+      SEGA uses an AlphaEvolve-inspired program-evolution pattern through OpenEvolve and GeoEvolve,
+      adding geographic retrieval and synthetic-only search before frozen real-data deployment. This
+      is an explicitly described indirect methodological lineage, not reuse of AlphaEvolve's private
+      implementation.
+  - from: adsl-pde
+    to: pde-metasolvers
+    type: contrasts
+    dimension: design-object
+    description: >-
+      ADSL-PDE evolves typed descriptions of neural architectures, losses and training procedures,
+      whereas the PDE meta-solver system searches hybrid linear-solver configurations around fixed
+      pretrained representations.
+  - from: autosella
+    to: aioa
+    type: contrasts
+    dimension: feedback
+    description: >-
+      AutoSella admits optimizer changes using force cost and mean energy recovery on training and
+      validation splits, whereas AIOA checks forces and path geometry before evaluating frozen run
+      outputs on blind problems.
+  - from: fermilink
+    to: aioa
+    type: contrasts
+    dimension: feedback
+    description: >-
+      For scientific-code editing, FermiLink repeatedly uses a separate controller's cases to accept
+      changes, whereas AIOA combines in-loop numerical gates with adversarial kernel tests and a blind
+      evaluation of frozen optimizer outputs.
+  - from: funsearch
+    to: weak-schur
+    type: adapts
+    dimension: design-object
+    description: >-
+      The weak Schur study applies FunSearch to a class-priority function inside a fixed greedy
+      constructor, with a separate validity checker and explicit partition certificates.
+  - from: funsearch
+    to: quantum-circuits
+    type: adapts
+    dimension: search
+    description: >-
+      The quantum-circuit workflow explicitly adapts FunSearch's island and score-cluster program
+      evolution, adding verifier tool use inside proposals and circuit-validity and fault-tolerance
+      objectives.
+  - from: gendb-v
+    to: verified-quantum
+    type: contrasts
+    dimension: feedback
+    description: >-
+      Both separate synthesis from fixed specifications and independent proof checks. GenDB-V proves
+      SQL-engine behavior and measures runtime, while Verified Quantum additionally proves resource
+      bounds for programs too large to simulate classically.
+  - from: verified-quantum
+    to: quantum-circuits
+    type: contrasts
+    dimension: feedback
+    description: >-
+      Verified Quantum uses Lean proofs for general logical programs and resource bounds, while
+      Quantum Circuits exploits Clifford structure for exact stabilizer checking and enumerated
+      physical-circuit fault criteria.
+  - from: verified-quantum
+    to: quantum-compiler
+    type: contrasts
+    dimension: feedback
+    description: >-
+      Verified Quantum checks Lean proofs of full program specifications and cost. The RSA compiler
+      instead combines sampled basis trajectories, exact symbolic measurement-phase checks and
+      analytical overflow bounds, with distinct coverage guarantees.
+  - from: modelblaster
+    to: metaforge
+    type: contrasts
+    dimension: feedback
+    description: >-
+      ModelBlaster updates hardware-state-indexed technique evidence, while MetaFORGE rewrites a
+      persistent coding skill and retrieves distilled task lessons. Both adapt future proposals
+      through memory rather than model-weight training.
+  - from: hlsclaw
+    to: infrarsi
+    type: contrasts
+    dimension: search
+    description: >-
+      Both jointly search source changes and configuration choices. HLSClaw uses synthesis-driven
+      constraint-first beam search over hardware directives, whereas InfraRSI models measured time and
+      censored memory to assemble feasible training-code and launch-setting combinations.
+  - from: specpilot
+    to: kernelseek
+    type: contrasts
+    dimension: search
+    description: >-
+      SpecPilot directs kernel and systems search through encoded cost ceilings and coordinated
+      experiments, while KernelSeek's demonstrated campaign obtains bottleneck direction from
+      strategically timed human questions.
+  - from: infrarsi
+    to: a-train
+    type: contrasts
+    dimension: design-object
+    description: >-
+      InfraRSI preserves a declared learning workload while searching implementation patches and
+      launch settings. A-Train also changes the learning procedure and selects complete trainers by
+      time to a fixed quality target.
+  - from: dgm
+    to: compounding-kernel
+    type: adapts
+    dimension: search
+    description: >-
+      CompoundingKernel explicitly adapts DGM's archive of alternative stepping stones to per-problem
+      archives of correct GPU kernels, with an LLM controller selecting parents and implementation
+      directions.
+  - from: alphaevolve
+    to: polymorph
+    type: contrasts
+    dimension: design-object
+    description: >-
+      Polymorph contrasts offline evaluator-driven policy search with generating a parameterized
+      policy and its lightweight online tuner, allowing workload adaptation without new LLM calls.
+  - from: specpilot
+    to: metaforge
+    type: contrasts
+    dimension: feedback
+    description: >-
+      Both carry execution evidence into later design tasks, but SpecPilot transfers replayable code
+      mechanisms with dependencies while MetaFORGE transfers rewritten coding skills and retrieved
+      natural-language lessons.
+  - from: specpilot
+    to: gendb-v
+    type: contrasts
+    dimension: feedback
+    description: >-
+      Both keep acceptance checks outside the optimizing agent. SpecPilot tests behavioral consistency
+      statistically against the original runtime, whereas GenDB-V requires proofs against fixed SQL
+      semantics for all valid inputs in its declared domain.
+  - from: kernel-proof
+    to: kernelarmor
+    type: contextualizes
+    dimension: feedback
+    description: >-
+      KernelArmor explicitly positions formal memory and thread safety as complementary to kernel
+      equivalence verification. A kernel can preserve numerical outputs on its valid inputs yet
+      require separate proofs that accesses and synchronization are safe.
+  - from: kernelarmor
+    to: edagoat
+    type: contrasts
+    dimension: feedback
+    description: >-
+      Both insert a validation gate into code optimization. KernelArmor demands a conditional
+      deductive safety proof, while EDAGoat enforces project tests and end-product design-quality
+      constraints. These gates establish different properties and cannot substitute for each other.
+  - from: autoprofiler
+    to: warpline
+    type: contrasts
+    dimension: feedback
+    description: >-
+      AutoProfiler learns a branching policy for choosing compact hardware-counter evidence, while
+      Warpline instruments the executed binary and aligns warp events with profiler traces. They
+      address diagnostic ambiguity through evidence selection and richer evidence acquisition
+      respectively.
+  - from: hlsclaw
+    to: rtl-coopt
+    type: contrasts
+    dimension: search
+    description: >-
+      HLSClaw alternates source restructuring with synthesis-guided hardware-directive search. RTL
+      Co-Optimization instead routes individual regions between RTL rewrites and synthesis-algorithm
+      edits, then remeasures their greedy integration into the complete design.
+  - from: dgm
+    to: rsibench-infra
+    type: contextualizes
+    dimension: design-object
+    description: >-
+      RSIBench-Infra explicitly distinguishes DGM-style improvement of an agent's own code from
+      improvement of the infrastructure that executes AI workloads. It evaluates the latter through
+      deployable stack-wide artifacts and isolated quality checks.
+  - from: infrarsi
+    to: rsibench-infra
+    type: contrasts
+    dimension: feedback
+    description: >-
+      InfraRSI gates individual training-code and setting combinations with workload contracts and
+      execution receipts. RSIBench-Infra evaluates a delivered software layer in a fresh deployment,
+      using a separate job for task-quality and end-to-end measurements. They locate the trusted
+      boundary at search-time trials and deployable artifacts respectively.
+  - from: rngd-kernel-loop
+    to: kernelshift
+    type: contrasts
+    dimension: feedback
+    description: >-
+      RNGD Kernel Loop actively builds and rechecks new-platform knowledge using compiler probes and
+      device microbenchmarks. KernelShift distinguishes added hardware information from successful use
+      of a new programming model, finding that its SME2 documentation gains mostly come from fallback
+      to Neon.
+  - from: ascendgym
+    to: compounding-kernel
+    type: contrasts
+    dimension: feedback
+    description: >-
+      AscendGYM scores when improvements appear along a token-accounted search trajectory, including
+      failed attempts. CompoundingKernel compares equal-time and equal-candidate searches and finds
+      that more candidates explain a controller's time-budget advantage. Together they show why final
+      kernel speedup alone does not establish search efficiency.
+  - from: kernel-proof
+    to: lark
+    type: contrasts
+    dimension: feedback
+    description: >-
+      Both seek machine-checked equivalence for generated GPU code. Kernel Proofs models Float32 with
+      a separate VerCors safety branch, while LARK checks decomposition from shared instruction
+      semantics under exact arithmetic.
+  - from: lark
+    to: kernelaudit
+    type: contrasts
+    dimension: feedback
+    description: >-
+      LARK proves kernel equivalence under an exact-arithmetic machine model. KernelAudit uses
+      execution evidence to check numerical behavior, task-specific library-use rules and timing
+      integrity, which that semantic certificate does not establish.
+  - from: correct-first
+    to: kernelaudit
+    type: contrasts
+    dimension: feedback
+    description: >-
+      Correct First deliberately retains vendor primitives to make local-model optimization reliable.
+      KernelAudit shows why such delegation must be judged against an explicit task contract rather
+      than universally treated as valid or forbidden.
+  - from: rsi-pdebench
+    to: cae-bench
+    type: contrasts
+    dimension: scope
+    description: >-
+      Both evaluate frozen numerical solvers on new inputs. RSI-PDEbench requires identifying an
+      unknown equation and coefficients from a supplied candidate library and sparse observations.
+      CAE-Bench provides the physical task and tests one solver across its unseen cases.
+  - from: llamea-bo
+    to: centre-bias
+    type: contextualizes
+    dimension: feedback
+    description: >-
+      Centre Bias audits released LLaMEA-BO optimizers and isolates origin initialization and
+      unscrambled Sobol sampling as causes of extreme translation sensitivity in two generated
+      programs.
+  - from: frontieror
+    to: frontieror-challenge
+    type: extends
+    dimension: scope
+    description: >-
+      The Challenge reuses FrontierOR's audited tasks and checking infrastructure, adding staged
+      problem release, separate executable-code and self-hosted tracks, and a final stage of new
+      problems.
+  - from: quantforge
+    to: compressionbench
+    type: contrasts
+    dimension: design-object
+    description: >-
+      QuantForge searches quantization algorithms under a fixed MXFP4 contract using simulated
+      quantization. CompressionBench searches the stored weight representation together with
+      executable inference code and checks both saved and resident weight storage.
+  - from: evo-bnb
+    to: scoring-networks
+    type: contrasts
+    dimension: design-object
+    description: >-
+      Evo-B&B generates branching and node-selection code structures and selectively tunes their
+      parameters. Scoring Networks uses LLM-written JSON weights for small neural scorers, contrasting
+      executable policy design with direct parameter writing inside an exact SCIP solver.
+  - from: modular-game-search
+    to: playscriptbench
+    type: contrasts
+    dimension: design-object
+    description: >-
+      Modular Game Search evolves transferable search routines that call a forward simulator and
+      separates them from rule-derived priors. PlayScriptBench synthesizes game-specific perception
+      and feedback-control programs, using oracle perception to isolate strategy quality.
+  - from: memevo-video
+    to: morse
+    type: contrasts
+    dimension: search
+    description: >-
+      MemEvo adds memory operators within fixed causal roles and a fixed model environment. MORSE
+      instead revises the streaming read-write harness and requests host-reviewed perception tools,
+      trading a constrained operator interface for a changing capability inventory under latency
+      gates.
+  - from: mape
+    to: morse
+    type: contrasts
+    dimension: design-object
+    description: >-
+      MAPE searches conversational build-retrieve-compose programs and amortized token costs. MORSE
+      searches causal streaming read-write programs and moves reusable visual computation to the write
+      path, exposing how query reuse and latency change where memory processing should occur.
+  - from: harnessflow
+    to: flex-rsi
+    type: contrasts
+    dimension: search
+    description: >-
+      HarnessFlow keeps its coding proposer and archive-based harness search procedure fixed. Flex-RSI
+      lets an improver edit both the executor and its own executable implementation while an external
+      host retains evaluator and budget control.
+  - from: flex-rsi
+    to: rsi-pdebench
+    type: contrasts
+    dimension: design-object
+    description: >-
+      Flex-RSI exposes executable executor and improver code to self-editing. RSI-PDEbench's harness
+      evolves solver code, policy text and memory under a fixed executable supervisor, making the
+      boundary of self-modification explicit.
+  - from: harnessflow
+    to: pase
+    type: contrasts
+    dimension: design-object
+    description: >-
+      HarnessFlow can rewrite the agent control loop and copy library mechanisms into a complete
+      harness. PASE evolves separately documented callable programs while keeping the consuming ReAct
+      executor fixed, contrasting runtime redesign with reusable capability repair.
+  - from: dgm
+    to: elite
+    type: contrasts
+    dimension: feedback
+    description: >-
+      DGM uses coding-task performance and execution logs to guide self-modification within an
+      archive. ELITE removes downstream candidate-task evidence from evolution and integrates
+      same-parent code changes, admitting descendants through deterministic operational gates.
+  - from: harnessflow
+    to: elite
+    type: contrasts
+    dimension: feedback
+    description: >-
+      HarnessFlow chooses complete harness candidates by repeated validation scores. ELITE combines
+      implementation mechanisms and applies operational gates without downstream task scores, trading
+      measured task-selection evidence for evaluation-free development.
+  - from: mutation-without-variation
+    to: verifier-noise
+    type: contrasts
+    dimension: feedback
+    description: >-
+      Mutation Dynamics accepts every valid edit to measure structural attractors without fitness
+      selection. Verifier Noise calibrates unselected mutation walks and then studies how noisy
+      acceptance changes executed program quality, separating proposer drift from selection effects.

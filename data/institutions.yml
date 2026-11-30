@@ -1551,3 +1551,232 @@ north-carolina-state:
   initials: NCSU
   website: https://www.ncsu.edu/
   accent: '#b52b38'
+umass-amherst:
+  name: University of Massachusetts Amherst
+  short_name: UMass Amherst
+  initials: UMass
+  website: 'https://www.umass.edu'
+  accent: '#881c1c'
+hhmi:
+  name: Howard Hughes Medical Institute
+  short_name: HHMI
+  initials: HHMI
+  website: 'https://www.hhmi.org'
+  accent: '#286a5c'
+engineai:
+  name: EngineAI
+  short_name: EngineAI
+  initials: EAI
+  website: 'https://www.engineai.com.cn'
+  accent: '#626e7c'
+meituan:
+  name: Meituan
+  short_name: Meituan
+  initials: MT
+  website: 'https://www.meituan.com'
+  accent: '#b27b16'
+iit-delhi:
+  name: Indian Institute of Technology Delhi
+  short_name: IIT Delhi
+  initials: IITD
+  accent: '#9b2638'
+brown:
+  name: Brown University
+  short_name: Brown
+  initials: Brown
+  accent: '#5b3428'
+northeastern-us:
+  name: Northeastern University
+  short_name: Northeastern US
+  initials: NEU
+  accent: '#c8102e'
+sichuan-university:
+  name: Sichuan University
+  short_name: Sichuan University
+  initials: SCU
+  accent: '#b5262d'
+michigan:
+  name: University of Michigan
+  short_name: Michigan
+  initials: UMich
+  accent: '#00274c'
+ufsc:
+  name: Federal University of Santa Catarina
+  short_name: UFSC
+  initials: UFSC
+  accent: '#456a79'
+universite-laval:
+  name: Université Laval
+  short_name: Laval
+  initials: Laval
+  accent: '#456a79'
+ifsc:
+  name: Federal Institute of Santa Catarina
+  short_name: IFSC
+  initials: IFSC
+  accent: '#456a79'
+x32-studio:
+  name: X32 Studio
+  short_name: X32 Studio
+  initials: X32
+  accent: '#456a79'
+tum:
+  name: Technical University of Munich
+  short_name: TUM
+  initials: TUM
+  accent: '#456a79'
+university-iowa:
+  name: University of Iowa
+  short_name: Iowa
+  initials: Iowa
+  accent: '#456a79'
+kyung-hee:
+  name: Kyung Hee University
+  short_name: Kyung Hee
+  initials: KHU
+  accent: '#456a79'
+kias:
+  name: Korea Institute for Advanced Study
+  short_name: KIAS
+  initials: KIAS
+  accent: '#456a79'
+university-delaware:
+  name: University of Delaware
+  short_name: Delaware
+  initials: UD
+  accent: '#456a79'
+university-bologna:
+  name: University of Bologna
+  short_name: Bologna
+  initials: UNIBO
+  accent: '#456a79'
+carleton-college:
+  name: Carleton College
+  short_name: Carleton College
+  initials: CC
+  accent: '#456a79'
+waynesburg-university:
+  name: Waynesburg University
+  short_name: Waynesburg
+  initials: WU
+  accent: '#456a79'
+rochester-institute-technology:
+  name: Rochester Institute of Technology
+  short_name: RIT
+  initials: RIT
+  accent: '#456a79'
+university-munster:
+  name: University of Münster
+  short_name: Münster
+  initials: UM
+  accent: '#456a79'
+max-planck-science-light:
+  name: Max Planck Institute for the Science of Light
+  short_name: MPL
+  initials: MPL
+  accent: '#327d77'
+fau-erlangen-nuremberg:
+  name: Friedrich-Alexander University Erlangen-Nuremberg
+  short_name: FAU
+  initials: FAU
+  accent: '#1b4a79'
+google-quantum-ai:
+  name: Google Quantum AI
+  short_name: Google Quantum AI
+  initials: GQAI
+  accent: '#4285f4'
+intelligent-quantum-inception:
+  name: 'Intelligent Quantum Inception Co., Ltd.'
+  short_name: IQI
+  initials: IQI
+  accent: '#4a6f91'
+snowflake:
+  name: Snowflake
+  short_name: Snowflake
+  initials: SNOW
+  accent: '#249edc'
+tokenrhythm:
+  name: TokenRhythm Technologies
+  short_name: TokenRhythm
+  initials: TR
+  accent: '#5468ab'
+infinigence-ai:
+  name: Infinigence AI
+  short_name: Infinigence
+  initials: INF
+  accent: '#6561a3'
+arm:
+  name: Arm Ltd.
+  short_name: Arm
+  initials: ARM
+  accent: '#0091bd'
+ibm:
+  name: IBM
+  short_name: IBM
+  initials: IBM
+  accent: '#0f62fe'
+university-central-florida:
+  name: University of Central Florida
+  short_name: UCF
+  initials: UCF
+  accent: '#8b6a22'
+niigata-university:
+  name: Niigata University
+  short_name: Niigata
+  initials: NU
+  accent: '#286166'
+hokkaido-university:
+  name: Hokkaido University
+  short_name: Hokkaido
+  initials: HU
+  accent: '#315c4d'
+link-heart-limited:
+  name: Link Heart Limited
+  short_name: Link Heart
+  initials: LHL
+  accent: '#536c88'
+eastern-institute-technology-ningbo:
+  name: 'Eastern Institute of Technology, Ningbo'
+  short_name: EIT Ningbo
+  initials: EIT
+  accent: '#276b91'
+quettaflop-ai:
+  name: Quettaflop AI
+  short_name: Quettaflop AI
+  initials: QAI
+  accent: '#446482'
+epfl:
+  name: École Polytechnique Fédérale de Lausanne
+  short_name: EPFL
+  initials: EPFL
+  accent: '#b34844'
+butkeraites-intelligent-solutions:
+  name: Butkeraites Intelligent Solutions
+  short_name: BIS
+  initials: BIS
+  accent: '#426d6f'
+utah-state-university:
+  name: Utah State University
+  short_name: Utah State
+  initials: USU
+  accent: '#354f79'
+arizona-state-university:
+  name: Arizona State University
+  short_name: Arizona State
+  initials: ASU
+  accent: '#8c4b4d'
+cas-cnic:
+  name: 'Computer Network Information Center, Chinese Academy of Sciences'
+  short_name: CNIC CAS
+  initials: CNIC
+  accent: '#3d6591'
+mit-ibm-watson-ai-lab:
+  name: MIT-IBM Watson AI Lab
+  short_name: MIT-IBM
+  initials: MIW
+  accent: '#48749a'
+university-pittsburgh:
+  name: University of Pittsburgh
+  short_name: Pitt
+  initials: Pitt
+  accent: '#2f5277'
