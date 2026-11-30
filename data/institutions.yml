@@ -1780,3 +1780,8 @@ university-pittsburgh:
   short_name: Pitt
   initials: Pitt
   accent: '#2f5277'
+hangzhou-normal-university:
+  name: Hangzhou Normal University
+  short_name: Hangzhou Normal
+  initials: HZNU
+  accent: '#275d83'
