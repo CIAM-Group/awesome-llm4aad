@@ -1785,3 +1785,9 @@ hangzhou-normal-university:
   short_name: Hangzhou Normal
   initials: HZNU
   accent: '#275d83'
+university-of-maryland:
+  name: University of Maryland, College Park
+  short_name: UMD
+  initials: UMD
+  website: https://umd.edu/
+  accent: '#b3282d'
