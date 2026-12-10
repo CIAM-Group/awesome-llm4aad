@@ -66,4 +66,4 @@ Future systems should combine reflection with behavioral diversity, tree or arch
 
 ## Connections
 
-The atlas treats ReEvo as an extension of the feedback channel in the AHD line and links forward to HSEvo's analysis of diversity versus objective quality.
+The atlas treats ReEvo as an extension of the feedback channel in the AAD line and links forward to HSEvo's analysis of diversity versus objective quality.

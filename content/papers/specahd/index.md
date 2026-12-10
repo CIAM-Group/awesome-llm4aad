@@ -29,7 +29,7 @@ summary: SpecAHD jointly learns where to expose bounded repair regions and which
 
 ## Why it matters
 
-Most AHD systems design one heuristic that has to perform well across every region of every instance. In large-scale routing, the cost landscape is heterogeneous: short, dense city tours share little structure with long, capacity-tight depot tours. A single globally optimized heuristic tends to be dragged toward the average behavior and underperforms on every region. SpecAHD moves specialization inside the search, so the framework can decide both which regions deserve dedicated repair and which heuristics should serve them.
+Most AAD systems design one heuristic that has to perform well across every region of every instance. In large-scale routing, the cost landscape is heterogeneous: short, dense city tours share little structure with long, capacity-tight depot tours. A single globally optimized heuristic tends to be dragged toward the average behavior and underperforms on every region. SpecAHD moves specialization inside the search, so the framework can decide both which regions deserve dedicated repair and which heuristics should serve them.
 
 ## Core method
 

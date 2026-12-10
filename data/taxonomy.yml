@@ -33,7 +33,7 @@ relation_types:
     direction: directed
   contextualizes:
     label: Contextualizes
-    description: A survey, benchmark, or adjacent paper places an AHD method in a broader research context.
+    description: A survey, benchmark, or adjacent paper places an AAD method in a broader research context.
     use_when: The source has a documented citation or synthesis relationship but no method inheritance claim.
     avoid_when: The papers have a direct method extension, adaptation, or concrete alternative path.
     direction: directed

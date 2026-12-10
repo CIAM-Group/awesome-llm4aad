@@ -36,7 +36,7 @@ A routing heuristic that performs well on static instances can be expensive to r
 
 ## Core method
 
-The host AHD system still generates and modifies heuristic programs. In guided local search, the editable function updates edge distances before fixed perturbation and local-improvement operations. In iterated local search, it produces a perturbed tour. ERDR changes evaluation and survivor selection while retaining the host's proposal operators and generation budget.
+The host AAD system still generates and modifies heuristic programs. In guided local search, the editable function updates edge distances before fixed perturbation and local-improvement operations. In iterated local search, it produces a perturbed tour. ERDR changes evaluation and survivor selection while retaining the host's proposal operators and generation budget.
 
 Source instances are partitioned into disjoint training and validation groups. Routine evaluations use training groups. At each population update, candidates entering survivor selection are evaluated on validation groups, whose scores determine the next population. Thus these validation instances actively influence evolution. They are not an untouched final test set.
 

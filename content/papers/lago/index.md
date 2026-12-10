@@ -30,7 +30,7 @@ summary: LaGO decomposes LLM-driven heuristic search into forward evaluation, ba
 
 ## Why it matters
 
-Most LLM-AHD systems evolve heuristic functions inside a fixed scaffold and conflate evaluation, critique, and code generation into a single loop. That is convenient but makes it difficult to swap in richer critics, alternative update rules, or role-specific executors without rewriting the whole pipeline. LaGO argues that what looks like a single "LLM + evaluator + reflector" cycle is actually a modular program-optimization process that can be partially reused, partially replaced, and partially compared.
+Most LLM-AAD systems evolve heuristic functions inside a fixed scaffold and conflate evaluation, critique, and code generation into a single loop. That is convenient but makes it difficult to swap in richer critics, alternative update rules, or role-specific executors without rewriting the whole pipeline. LaGO argues that what looks like a single "LLM + evaluator + reflector" cycle is actually a modular program-optimization process that can be partially reused, partially replaced, and partially compared.
 
 ## Core method
 
@@ -40,7 +40,7 @@ LaGO separates the search into three explicit roles:
 - A **backward pass** maps those records into a semantic gradient, which can be a natural-language critique, structured feature statistics, an executable analyst, or a hybrid of them.
 - An **update step** uses the gradient to propose new programs, and supports both constructive and refinement heuristics, soft penalty shaping, and code-writing analysts that perform lightweight numerical experiments.
 
-This view lets the authors treat several existing AHD pipelines as restricted instances of LaGO with frozen roles. The framework also introduces diversity-aware population management and is evaluated across four real combinatorial optimization domains (pickup and delivery, crew pairing, technology mapping, intraoperative optimization) where LaGO improves the quality-yield trade-off over strong baselines.
+This view lets the authors treat several existing AAD pipelines as restricted instances of LaGO with frozen roles. The framework also introduces diversity-aware population management and is evaluated across four real combinatorial optimization domains (pickup and delivery, crew pairing, technology mapping, intraoperative optimization) where LaGO improves the quality-yield trade-off over strong baselines.
 
 ![LaGO framework overview](./lago_method.png)
 

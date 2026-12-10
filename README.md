@@ -6,7 +6,7 @@
 
 An open collection of research on LLM-driven algorithm design.
 
-[![AHD Papers collection illustration](docs/assets/collection-cover.svg)](https://ciam-group.github.io/awesome-llm4aad/)
+[![AAD Papers collection illustration](docs/assets/collection-cover.svg)](https://ciam-group.github.io/awesome-llm4aad/)
 
 [Website](https://ciam-group.github.io/awesome-llm4aad/) · [Papers](#papers) · [Contribute](#contributing)
 
@@ -318,8 +318,8 @@ Open a month to browse. The latest month is expanded.
 
 | Paper | Publication | Links |
 | :--- | :--- | :--- |
-| <a href="https://arxiv.org/pdf/2605.08756">AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2605.08756) · [Note](content/papers/ahd-agent/index.md) · [Code](https://github.com/Antoniano1963/AHD-Agent) |
 | <a href="https://arxiv.org/pdf/2605.28197">Automated Heuristic Design for Network Operations</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2605.28197) · [Note](content/papers/ahd-network/index.md) |
+| <a href="https://arxiv.org/pdf/2605.08756">AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2605.08756) · [Note](content/papers/ahd-agent/index.md) · [Code](https://github.com/Antoniano1963/AHD-Agent) |
 | <a href="https://arxiv.org/pdf/2605.14661">LLM-Enabled Automated Algorithm Design for Multiuser Fluid Antenna Communications</a> | IEEE TWC 2026 | [Paper PDF](https://arxiv.org/pdf/2605.14661) · [Note](content/papers/autoport/index.md) |
 | <a href="https://arxiv.org/pdf/2605.25658">AutoSG: LLM-Driven Solver Generation Solely from Task Prompts for Expensive Optimization</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2605.25658) · [Note](content/papers/autosg/index.md) |
 | <a href="https://arxiv.org/pdf/2605.10598">Budget-Efficient Automatic Algorithm Design via Code Graph</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2605.10598) · [Note](content/papers/codegraph/index.md) |

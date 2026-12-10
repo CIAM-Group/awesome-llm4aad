@@ -39,7 +39,7 @@ The case study compares contextualized evolution with original EoH prompting, in
 
 - A reproducible way to package scarce domain knowledge into an evolutionary prompt.
 - Evidence that contextualization can partly compensate for limited pretrained domain knowledge.
-- An application of LLM-AHD outside the usual routing and packing benchmarks.
+- An application of LLM-AAD outside the usual routing and packing benchmarks.
 
 ## Strengths and limitations
 

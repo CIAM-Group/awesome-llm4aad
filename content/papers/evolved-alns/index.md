@@ -29,7 +29,7 @@ summary: The framework decomposes ALNS into seven modules, evolves each with an 
 
 ## Why it matters
 
-ALNS couples operators with adaptive and control logic that is usually hand-crafted. Prior LLM-AHD often evolves only destroy or repair operators and freezes higher layers. Strong operators can still be limited by static weights, acceptance rules, or destruction schedules.
+ALNS couples operators with adaptive and control logic that is usually hand-crafted. Prior LLM-AAD often evolves only destroy or repair operators and freezes higher layers. Strong operators can still be limited by static weights, acceptance rules, or destruction schedules.
 
 ## Core method
 
@@ -72,4 +72,4 @@ Joint co-evolution of interacting modules, cheaper evaluators, and reusable Evol
 
 ## Connections
 
-Evolved-ALNS expands LLM-AHD from local operators to a complete ALNS stack. The atlas records a generalization of EoH along design-object.
+Evolved-ALNS expands LLM-AAD from local operators to a complete ALNS stack. The atlas records a generalization of EoH along design-object.

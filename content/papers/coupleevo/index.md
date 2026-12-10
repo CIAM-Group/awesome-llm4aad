@@ -42,7 +42,7 @@ Two coupled optimization problems compare convergence and final quality. Decompo
 
 ## Strengths and limitations
 
-The comparison exposes a decision that single-component AHD avoids. Freezing components can lock in early mistakes, while iterative and integrated schemes multiply evaluation cost. Two examples are insufficient to prescribe one strategy for every coupling structure.
+The comparison exposes a decision that single-component AAD avoids. Freezing components can lock in early mistakes, while iterative and integrated schemes multiply evaluation cost. Two examples are insufficient to prescribe one strategy for every coupling structure.
 
 ## What to improve
 

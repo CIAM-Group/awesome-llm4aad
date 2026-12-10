@@ -46,7 +46,7 @@ Experiments generate the next-city selection function of a constructive TSP solv
 
 ## Strengths and limitations
 
-The search mechanism is compact and produces directly executable rules. Evidence is confined to TSP and one reported backbone, and the reported aggregates should not be read as a universal ranking of AHD frameworks. Temperature is only an indirect control of behavioral diversity.
+The search mechanism is compact and produces directly executable rules. Evidence is confined to TSP and one reported backbone, and the reported aggregates should not be read as a universal ranking of AAD frameworks. Temperature is only an indirect control of behavioral diversity.
 
 ## What to improve
 

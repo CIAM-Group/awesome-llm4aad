@@ -30,7 +30,7 @@ summary: PathWise formulates heuristic discovery as a sequential decision proces
 
 ## Why it matters
 
-Existing LLM-based AHD methods rely on fixed evolutionary rules and static prompt templates, leading to myopic generation, redundant evaluations, and limited reasoning about heuristic derivation. PathWise introduces a stateful, semantic representation of the search trajectory and a planning-based approach to overcome these limitations.
+Existing LLM-based AAD methods rely on fixed evolutionary rules and static prompt templates, leading to myopic generation, redundant evaluations, and limited reasoning about heuristic derivation. PathWise introduces a stateful, semantic representation of the search trajectory and a planning-based approach to overcome these limitations.
 
 ![PathWise paper overview](./images/Overview_of_PathsWise.png)
 
@@ -45,7 +45,7 @@ PathWise is a multi-agent framework that constructs an entailment graph encoding
 Introduces a hybrid graph-based and population-based formulation of heuristic evolution via an entailment graph that captures derivation cand performance history.
 Proposes a coordinated multi-agent LLM framework with policy, world model, and critic agents that enables state-aware, self-evolving heuristic generation.
 Incorporates prompt-level diversity through perturbation and state shuffling to promote broader exploration.
-Demonstrates consistent improvements over state-of-the-art LLM-based AHD methods across multiple combinatorial optimization problems, with faster convergence and strong scalability.
+Demonstrates consistent improvements over state-of-the-art LLM-based AAD methods across multiple combinatorial optimization problems, with faster convergence and strong scalability.
 
 ## Strengths and limitations
 

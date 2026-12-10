@@ -49,7 +49,7 @@ Evolution then proceeds through multi-problem LLM-EPS. Heuristics associated wit
 
 ## Contributions
 
-- An end-to-end AHD framework that lets existing LLM-EPS methods operate without manually specified GAFs.
+- An end-to-end AAD framework that lets existing LLM-EPS methods operate without manually specified GAFs.
 - A language reduction mechanism in which the LLM generates reduction functions for mapping instances and solutions between COPs.
 - A reduction refinement step that updates reductions when their associated heuristics stagnate.
 - Experiments on six COPs showing competitive or improved performance with minimal human involvement.

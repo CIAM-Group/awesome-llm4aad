@@ -48,7 +48,7 @@ An **uncertainty-aware acquisition rule** combines predicted utility, utility un
 
 ## Contributions
 
-- Formulates pre-generation operator-parent selection as a learned action-selection problem for guiding LLM code generation in AHD.
+- Formulates pre-generation operator-parent selection as a learned action-selection problem for guiding LLM code generation in AAD.
 - Introduces the dual-surrogate module and an uncertainty-aware acquisition rule that allocates expensive LLM and evaluator calls.
 - Provides empirical comparisons, ablation studies, and action-selection analyses across a diverse heuristic-design suite, showing behavior beyond simple archive ranking or fixed operator preferences.
 

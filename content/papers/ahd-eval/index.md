@@ -33,7 +33,7 @@ Early LLM-based evolutionary program-search papers used different tasks, models,
 
 ## Core method
 
-The benchmark reimplements four LLM-based EPS methods plus a simple baseline, evaluates four AHD problems, spans nine open and closed LLMs, and repeats each setting five times. Performance is aggregated relative to domain baselines, while separate studies examine evolutionary operators, prompt strategies, model choice, query budget, and initialization.
+The benchmark reimplements four LLM-based EPS methods plus a simple baseline, evaluates four AAD problems, spans nine open and closed LLMs, and repeats each setting five times. Performance is aggregated relative to domain baselines, while separate studies examine evolutionary operators, prompt strategies, model choice, query budget, and initialization.
 
 The main result is nuanced: evolutionary search generally matters, but method rankings vary with the LLM and problem, and simple components can explain part of the reported progress. All implementations and model interfaces are released in one repository.
 

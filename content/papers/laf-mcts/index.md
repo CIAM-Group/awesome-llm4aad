@@ -49,4 +49,4 @@ Use execution-based similarity for pruning, transfer decomposers across scale di
 
 ## Connections
 
-LaF-MCTS specializes tree-structured AHD for large-scale CVRP. Relative to MCTS-AHD, its tree is a three-tier solver-design hierarchy with explicit pruning and regrowth.
+LaF-MCTS specializes tree-structured AAD for large-scale CVRP. Relative to MCTS-AHD, its tree is a three-tier solver-design hierarchy with explicit pruning and regrowth.

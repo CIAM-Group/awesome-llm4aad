@@ -35,7 +35,7 @@ The operator is inserted into EoH-S and evaluated on TSP and online bin packing.
 
 - A two-stage variation operator separating structural perturbation from semantic repair.
 - I-Code as an explicit mechanism for crossing validity-induced boundaries.
-- Evidence that the operator improves an existing LLM-AHD framework on two tasks.
+- Evidence that the operator improves an existing LLM-AAD framework on two tasks.
 
 ## Strengths and limitations
 

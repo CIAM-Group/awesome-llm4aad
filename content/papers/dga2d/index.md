@@ -33,7 +33,7 @@ summary: DGA2D models open-ended algorithm design as directed graph walks over f
 
 ## Why it matters
 
-Most LLM-AHD systems evolve an isolated function inside a fixed solver scaffold, or evolve a single heuristic inside a search loop. Both routes limit the search to local algorithmic decisions: the rest of the algorithm — how operators are sequenced, which implementation variants are used, which components exist at all — is decided by the user. DGA2D argues that automated design should be free to change those decisions as well, and represents the open algorithm space as a graph that the LLM can simultaneously edit, extend, and traverse.
+Most LLM-AAD systems evolve an isolated function inside a fixed solver scaffold, or evolve a single heuristic inside a search loop. Both routes limit the search to local algorithmic decisions: the rest of the algorithm — how operators are sequenced, which implementation variants are used, which components exist at all — is decided by the user. DGA2D argues that automated design should be free to change those decisions as well, and represents the open algorithm space as a graph that the LLM can simultaneously edit, extend, and traverse.
 
 ## Core method
 
@@ -45,7 +45,7 @@ DGA2D structures the open algorithm space as a directed graph:
 
 The LLM edits operator code, rearranges connections, and chooses implementation variants. Bounded walks keep candidate pipelines tractable, and the framework combines pipeline-level rewards with **first-order path-dependent credit assignment** for implementation transitions. Low-credit implementations and edges are removed or replaced, while the LLM proposes new alternatives.
 
-Across twelve combinatorial optimization problems (including flexible job-shop scheduling, TSP, maximum independent set, and three-dimensional container loading), DGA2D reports lower normalized gaps than several LLM-driven AHD baselines, illustrating a route from fixed solver templates toward system-level algorithm synthesis.
+Across twelve combinatorial optimization problems (including flexible job-shop scheduling, TSP, maximum independent set, and three-dimensional container loading), DGA2D reports lower normalized gaps than several LLM-driven AAD baselines, illustrating a route from fixed solver templates toward system-level algorithm synthesis.
 
 ![DGA2D framework overview](./dga2d_method.png)
 

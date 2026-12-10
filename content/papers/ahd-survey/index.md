@@ -1,6 +1,6 @@
 ---
 id: ahd-survey
-short_title: 'Survey-AHD'
+short_title: 'Survey-AAD'
 title: A Systematic Survey on Large Language Models for Algorithm Design
 authors:
 - Fei Liu

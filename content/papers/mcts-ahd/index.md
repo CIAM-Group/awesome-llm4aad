@@ -31,7 +31,7 @@ summary: MCTS-AHD organizes LLM-generated heuristics in a tree so that temporari
 
 ## Why it matters
 
-Population-based LLM-AHD systems often preserve only the current elite candidates. That makes the search efficient but can discard a promising branch before its idea has been properly developed. MCTS-AHD treats the history of generated heuristics as a navigable tree.
+Population-based LLM-AAD systems often preserve only the current elite candidates. That makes the search efficient but can discard a promising branch before its idea has been properly developed. MCTS-AHD treats the history of generated heuristics as a navigable tree.
 
 ![MCTS-AHD paper overview](./images/paper-cover.jpg)
 
@@ -41,7 +41,7 @@ Population-based LLM-AHD systems often preserve only the current elite candidate
 
 Each heuristic is a node in a Monte Carlo tree. Selection balances exploitation of strong branches with exploration of less-visited branches; expansion asks the LLM to generate a new candidate; evaluation updates node statistics. The tree preserves ancestry and makes it possible to return to an underperforming parent whose descendants may still contain useful design directions.
 
-The paper evaluates the approach across several combinatorial optimization tasks and compares it with earlier LLM-AHD population procedures.
+The paper evaluates the approach across several combinatorial optimization tasks and compares it with earlier LLM-AAD population procedures.
 
 ## Contributions
 
@@ -59,4 +59,4 @@ Graph-based memory, behavior-aware similarity, and adaptive evaluation budgets c
 
 ## Connections
 
-MCTS-AHD is a search-level contrast to population-centered AHD systems and appears in the atlas as a branch from the EoH research line.
+MCTS-AHD is a search-level contrast to population-centered AAD systems and appears in the atlas as a branch from the EoH research line.

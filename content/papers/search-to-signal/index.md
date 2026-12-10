@@ -36,7 +36,7 @@ Shared-record and matched-token experiments trace advantages into parameter chan
 
 ## Contributions
 
-- A normalizer-aware audit of online AHD training signals.
+- A normalizer-aware audit of online AAD training signals.
 - Separates validity, valid-only quality, contextual improvement, and frontier discovery rather than reporting only the best endpoint.
 
 ## Strengths and limitations

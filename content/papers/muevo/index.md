@@ -55,14 +55,14 @@ Each candidate component is evaluated in several collaboration contexts, includi
 
 ## Contributions
 
-- A formulation of multi-heuristic LLM-AHD that optimizes an ordered ensemble of compatible components.
+- A formulation of multi-heuristic LLM-AAD that optimizes an ordered ensemble of compatible components.
 - A reversible component lifecycle that avoids one-shot top-*k* pre-selection.
 - Ensemble-aware co-evolution with relation memory and adaptive allocation of evaluation budget.
 - Evaluation across four combinatorial-optimization domains, two multi-component frameworks, and multiple LLM backbones.
 
 ## Evidence
 
-The paper evaluates MuEvo on selection hyper-heuristics and componentized ant colony optimization across TSP, CVRP, online bin packing, and flow-shop scheduling. It reports lower cost or optimality gap than human-designed defaults and strong LLM-AHD extensions on most datasets.
+The paper evaluates MuEvo on selection hyper-heuristics and componentized ant colony optimization across TSP, CVRP, online bin packing, and flow-shop scheduling. It reports lower cost or optimality gap than human-designed defaults and strong LLM-AAD extensions on most datasets.
 
 ![MuEvo results across four domains](./images/results.png)
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Annotate the curated AHD workbook without relying on an open Excel handle."""
+"""Annotate the curated AAD workbook without relying on an open Excel handle."""
 
 from __future__ import annotations
 
@@ -18,10 +18,11 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 
 REPO = Path(__file__).resolve().parents[1]
 PROJECT_ROOT = REPO.parent
+# Preserve the existing source filename so the external workbook remains reachable.
 WORKBOOK = PROJECT_ROOT / "literature/_data/AHD_papers_full.xlsx"
 ARXIV_XML = Path("/tmp/arxiv-selected.xml")
 NS = {"a": "http://www.w3.org/2005/Atom"}
-EXCLUDED_ARXIV_IDS = {"2605.07039"}  # PACEvolve++ is outside the AHD scope.
+EXCLUDED_ARXIV_IDS = {"2605.07039"}  # PACEvolve++ is outside the AAD scope.
 
 GREEN = "C6EFCE"
 YELLOW = "FFF2CC"
@@ -177,7 +178,7 @@ def main() -> None:
         record = {
             "importance_rank": None,
             "curation_tier": "website_sync",
-            "curation_reason": "already present in the AHD Papers website",
+            "curation_reason": "already present in the AAD Papers website",
             "title": paper["title"],
             "year": paper.get("year"),
             "venue": "website sync",
@@ -187,7 +188,7 @@ def main() -> None:
             "pdf_path": None,
             "tags": "website_sync",
             "categories": "",
-            "source": "ahd_papers_website",
+            "source": "aad_papers_website",
             "relevance_score": 10,
             "abstract": None,
         }
@@ -235,13 +236,13 @@ def main() -> None:
     if "Legend" in wb.sheetnames:
         del wb["Legend"]
     legend = wb.create_sheet("Legend", 0)
-    legend.append(["AHD Papers workbook annotation legend"])
+    legend.append(["AAD Papers workbook annotation legend"])
     legend.append(["Color", "Meaning"])
     for label, color, meaning in [
         ("Green", GREEN, "PDF contains an EoH citation anywhere; context records where it appears."),
         ("Yellow", YELLOW, "Recent arXiv candidate or PDF could not be verified."),
         ("Gray", GRAY, "No EoH match found."),
-        ("Blue status cell", BLUE, "Paper is already represented on the AHD Papers website."),
+        ("Blue status cell", BLUE, "Paper is already represented on the AAD Papers website."),
     ]:
         legend.append([label, meaning])
         legend.cell(legend.max_row, 1).fill = PatternFill("solid", fgColor=color)
@@ -254,7 +255,7 @@ def main() -> None:
             cell.alignment = Alignment(vertical="top", wrap_text=True)
     legend.freeze_panes = "A3"
 
-    fd, temp_name = tempfile.mkstemp(prefix="AHD_papers_full.", suffix=".xlsx", dir=str(WORKBOOK.parent))
+    fd, temp_name = tempfile.mkstemp(prefix="AAD_papers_full.", suffix=".xlsx", dir=str(WORKBOOK.parent))
     os.close(fd)
     try:
         wb.save(temp_name)

@@ -2,6 +2,8 @@
 
 This guide covers papers, images, relations, and the controlled classification system. The shortest workflow happens entirely in the browser. No repository download, Node.js installation, or npm command is required.
 
+Use **AAD Papers** for the collection and **AAD** for automatic algorithm design in editorial text. Preserve published paper titles, official method names such as MCTS-AHD, existing paper IDs and source URLs.
+
 ## What automation handles
 
 After you open a pull request, GitHub Actions checks the metadata, taxonomy values, relation endpoints, image paths, tests, and website build. It also generates the README paper directory to verify that the selected layout works with your changes. After merge, automation:

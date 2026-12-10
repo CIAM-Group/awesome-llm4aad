@@ -1,4 +1,4 @@
-# Contributing to Awesome LLM4AHD
+# Contributing to Awesome LLM4AAD
 
 Contributions should make the collection more accurate, easier to navigate, or clearer to read.
 

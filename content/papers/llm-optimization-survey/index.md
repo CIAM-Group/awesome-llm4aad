@@ -28,7 +28,7 @@ The overview connects language-model reasoning with optimization modeling, searc
 
 ## Core method
 
-This survey organizes language-model use in optimization modeling, solver construction, heuristic search, and evaluation. It is included as background for the atlas and should not be read as a new AHD method.
+This survey organizes language-model use in optimization modeling, solver construction, heuristic search, and evaluation. It is included as background for the atlas and should not be read as a new AAD method.
 
 ## Contributions
 
@@ -38,7 +38,7 @@ This survey organizes language-model use in optimization modeling, solver constr
 
 ## Strengths and limitations
 
-This is an overview rather than a new AHD system. Its claims should be read as a snapshot of the field at publication time.
+This is an overview rather than a new AAD system. Its claims should be read as a snapshot of the field at publication time.
 
 ## What to improve
 

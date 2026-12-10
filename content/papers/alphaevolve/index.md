@@ -66,7 +66,7 @@ The executable artifact and evaluator make the loop concrete, while the wider sy
 
 ## What to improve
 
-Open implementations, transparent evaluation harnesses, and standardized budgets would make comparisons with academic AHD systems more meaningful.
+Open implementations, transparent evaluation harnesses, and standardized budgets would make comparisons with academic AAD systems more meaningful.
 
 ## Connections
 

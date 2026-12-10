@@ -24,13 +24,13 @@ summary: "DyACE adapts heuristic operators online as the optimization process mo
 
 ## Why it matters
 
-A perturbation useful for escaping an early local optimum may be harmful during late refinement. Static AHD returns one fixed algorithm and assumes its behavior remains appropriate throughout the run. DyACE makes changing search conditions part of the design problem.
+A perturbation useful for escaping an early local optimum may be harmful during late refinement. Static AAD returns one fixed algorithm and assumes its behavior remains appropriate throughout the run. DyACE makes changing search conditions part of the design problem.
 
 ## Core method
 
 DyACE co-evolves a dynamic control strategy and executable heuristic operators. The upper level observes search state and selects or adapts behavior; the lower level supplies operators for that state. Look-Ahead Rollout Search estimates downstream consequences rather than accepting modifications from immediate reward alone.
 
-Experiments compare dynamic co-evolution with fixed and static-AHD baselines on perturbative combinatorial search, including stage-dependent behavior and rollout-cost analyses.
+Experiments compare dynamic co-evolution with fixed and static-AAD baselines on perturbative combinatorial search, including stage-dependent behavior and rollout-cost analyses.
 
 ## Contributions
 

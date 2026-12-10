@@ -52,7 +52,7 @@ Candidates are evaluated in Python on problem instance sets, with fitness define
 
 - A Planner performing state-aware operator selection and dynamic operator refinement when progress stalls, replacing indiscriminate use of a fixed operator pool.
 - A Bidirectional Experience Pool storing trajectory-aware, situation-conditioned positive and negative lessons with retrieval-augmented generation and utility-based pruning.
-- State-of-the-art results across TSP, KP, online BPP, CVRP, and VRPTW benchmarks, including the best TSPLIB generalization gap (11.54%) and improved token efficiency over strong LLM-based AHD baselines.
+- State-of-the-art results across TSP, KP, online BPP, CVRP, and VRPTW benchmarks, including the best TSPLIB generalization gap (11.54%) and improved token efficiency over strong LLM-based AAD baselines.
 
 ## Strengths and limitations
 

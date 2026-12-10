@@ -30,7 +30,7 @@ summary: CogMCTS integrates multi-round cognitive feedback, elite-aware candidat
 
 ## Why it matters
 
-Population-based LLM-AHD methods can discard weak heuristics that might produce useful descendants. MCTS preserves the tree, but does not by itself explain how historical experience, failures, and elite candidates should shape expansion. CogMCTS connects cognitive feedback directly to this loop.
+Population-based LLM-AAD methods can discard weak heuristics that might produce useful descendants. MCTS preserves the tree, but does not by itself explain how historical experience, failures, and elite candidates should shape expansion. CogMCTS connects cognitive feedback directly to this loop.
 
 ## Core method
 

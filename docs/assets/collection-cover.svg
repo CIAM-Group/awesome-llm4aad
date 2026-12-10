@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="250" viewBox="0 0 1280 250" role="img" aria-labelledby="title desc">
-  <title id="title">AHD Papers research collection</title>
-  <desc id="desc">A large AHD Papers title beside a decorative network of research nodes. The illustration does not encode actual paper relations.</desc>
+  <title id="title">AAD Papers research collection</title>
+  <desc id="desc">A large AAD Papers title beside a decorative network of research nodes. The illustration does not encode actual paper relations.</desc>
   <rect x="1" y="1" width="1278" height="248" rx="10" fill="#f4f7f5" stroke="#d5dfd9"/>
-  <text x="54" y="154" font-family="Georgia,serif" font-size="88" fill="#183d38">AHD Papers</text>
+  <text x="54" y="154" font-family="Georgia,serif" font-size="88" fill="#183d38">AAD Papers</text>
   <g fill="none" stroke="#b6c9c1" stroke-width="1.6">
     <path d="M730 130C785 130 780 54 836 54S908 94 958 94S1024 38 1083 38S1142 76 1193 76"/>
     <path d="M730 130C784 130 796 207 850 207S913 155 958 155S1024 209 1076 209S1150 164 1193 164"/>
