@@ -222,7 +222,7 @@ Open a month to browse. The latest month is expanded.
 </details>
 
 <details>
-<summary><strong>2026.08 · 32 papers</strong></summary>
+<summary><strong>2026.08 · 33 papers</strong></summary>
 
 | Paper | Publication | Links |
 | :--- | :--- | :--- |
@@ -233,6 +233,7 @@ Open a month to browse. The latest month is expanded.
 | <a href="https://arxiv.org/pdf/2604.16420">Breaking Validity-Induced Boundaries to Expand Algorithm Search Space: A Two-Stage AST-Based Operator for LLM-Driven Automated Heuristic Evolution</a> | GECCO Companion 2026 | [Paper PDF](https://arxiv.org/pdf/2604.16420) · [Note](content/papers/ast-evo/index.md) |
 | <a href="https://arxiv.org/pdf/2608.15546">ATLAS: Scaffold-Free Algorithm Synthesis by LLMs via Embedding-Guided Quality-Diversity Search</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2608.15546) · [Note](content/papers/atlas/index.md) · [Code](https://github.com/Danial-Yazdani/ATLAS) |
 | <a href="https://arxiv.org/pdf/2608.03653">AutoSND: From Execution Evidence to Structural Policies for Automated Network Dismantling Heuristic Discovery</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2608.03653) · [Note](content/papers/autosnd/index.md) · [Code](https://github.com/MirrorNew/AutoSND) |
+| <a href="https://arxiv.org/pdf/2608.16876">AutoSR: Automatic Symbolic Regression by Searching Research States</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2608.16876) · [Note](content/papers/autosr/index.md) · [Code](https://github.com/AutoResearch-Factory/AutoSR) |
 | <a href="https://arxiv.org/pdf/2608.21927">Bi-EZP: LLM-Guided Bilevel Program Evolution for Ensemble Zero-Cost Proxy Discovery</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2608.21927) · [Note](content/papers/bi-ezp/index.md) · [Code](https://anonymous.4open.science/r/Bi-EZP-318D) |
 | <a href="https://ijcai.org/proceedings/2026/0451.pdf">Learning to Solve and Optimize by Evolving Code</a> | IJCAI 2026 | [Paper PDF](https://ijcai.org/proceedings/2026/0451.pdf) · [Note](content/papers/checkmate/index.md) · [Code](https://git-ainf.aau.at/checkmate/ijcai26) |
 | <a href="https://ijcai.org/proceedings/2026/0736.pdf">LLM-guided Cutting-plane Management for Mixed-integer Linear Programming</a> | IJCAI AI4Tech 2026 | [Paper PDF](https://ijcai.org/proceedings/2026/0736.pdf) · [Note](content/papers/cut-management/index.md) · [Code](https://github.com/BeeeeenWANG/LLM-guided-cutting-plane-management) |
@@ -288,7 +289,7 @@ Open a month to browse. The latest month is expanded.
 </details>
 
 <details>
-<summary><strong>2026.06 · 16 papers</strong></summary>
+<summary><strong>2026.06 · 17 papers</strong></summary>
 
 | Paper | Publication | Links |
 | :--- | :--- | :--- |
@@ -300,6 +301,7 @@ Open a month to browse. The latest month is expanded.
 | <a href="https://arxiv.org/pdf/2606.08904">Order Matters: Unveiling the Hidden Impact of Macro Placement Sequences via Proxy-Guided LLM Evolution</a> | arXiv (Cornell University) 2026 | [Paper PDF](https://arxiv.org/pdf/2606.08904) · [Note](content/papers/macro-order/index.md) |
 | <a href="https://arxiv.org/pdf/2606.14202">MeEvo: Metacognitive Evolution Combined with Natural Evolution for Automatic Heuristic Design</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2606.14202) · [Note](content/papers/meevo/index.md) · [Code](https://github.com/Qzs1335/MeEvo) |
 | <a href="https://arxiv.org/pdf/2606.01975">Algorithmic algorithm development with LLMs: A Case Study on LLM-Usage for Contraction Order Optimization in Tensor Networks</a> | ArXiv.org 2026 | [Paper PDF](https://arxiv.org/pdf/2606.01975) · [Note](content/papers/algo-dev/index.md) |
+| <a href="https://www.global-sci.com/galley-file/39630?download=1">OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents</a> | Journal of Machine Learning 2026 | [Paper PDF](https://www.global-sci.com/galley-file/39630?download=1) · [Note](content/papers/optimai/index.md) |
 | <a href="https://arxiv.org/pdf/2606.02438">LLM-Evolved Pattern Generators for Optimal Classical Planning</a> | ArXiv.org 2026 | [Paper PDF](https://arxiv.org/pdf/2606.02438) · [Note](content/papers/pattern-gen/index.md) |
 | <a href="https://arxiv.org/pdf/2606.31801">RAISE: LLM-based Automated Heuristic Design with Robust Adversary Instance Search</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2606.31801) · [Note](content/papers/raise/index.md) |
 | <a href="https://arxiv.org/pdf/2606.16496">REFLEX: Reflective Evolution from LLM Experience</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2606.16496) · [Note](content/papers/reflex/index.md) |

@@ -2192,6 +2192,13 @@
       "short_name": "Hangzhou Normal",
       "initials": "HZNU",
       "accent": "#275d83"
+    },
+    "university-of-maryland": {
+      "name": "University of Maryland, College Park",
+      "short_name": "UMD",
+      "initials": "UMD",
+      "website": "https://umd.edu/",
+      "accent": "#b3282d"
     }
   },
   "relations": [
@@ -4749,6 +4756,20 @@
       "type": "contextualizes",
       "dimension": "design-object",
       "description": "The survey uses DGM to explain agents themselves as evolutionary artifacts. DGM modifies coding-agent repositories and branches through an archive, while its outer archive maintenance and parent selection remain fixed. The distinction identifies what agentic evolution actually changes."
+    },
+    {
+      "from": "or-survey",
+      "to": "optimai",
+      "type": "contextualizes",
+      "dimension": "feedback",
+      "description": "Section 3.1.2 discusses OptimAI's switching between alternative solutions during debugging as error correction in automated formulation. The survey cites the 2025 preprint, while this collection dates OptimAI by its later journal acceptance."
+    },
+    {
+      "from": "llm-sr",
+      "to": "autosr",
+      "type": "contrasts",
+      "dimension": "feedback",
+      "description": "LLM-SR feeds high-scoring equation programs back through an island buffer after coefficient fitting. AutoSR retains branch-specific investigations and reviewer criticism, using review-derived rewards to allocate further research effort."
     }
   ],
   "papers": [
@@ -7843,6 +7864,36 @@
       "body_html": "<h2>Why it matters</h2>\n<p>We consider LLM-based algorithm development through a case study on contractionorder optimisation for tensor networks with OpenEvolve. We pay particular attention to the choice of the LLM as well as design choices such as evaluation metric and test instances.</p>\n<h2>Core method</h2>\n<p>The study uses OpenEvolve to evolve executable contraction-order programs for tensor networks. Its experiments vary the language model, verifier/evaluation metric, and test-instance design, then inspect whether apparent gains transfer beyond the selected instances.</p>\n<h2>Contributions</h2>\n<ul>\n<li>A concrete OpenEvolve case study for tensor-network contraction order.</li>\n<li>A controlled analysis of model, verifier, and instance choices.</li>\n<li>Evidence that evaluation and interpretation remain central to coding-agent evolution.</li>\n</ul>\n<h2>Strengths and limitations</h2>\n<p>The method makes the design artifact executable and lets task feedback guide later proposals. Its conclusions remain tied to the evaluator, search budget, and task scaffold; transfer outside the reported settings is therefore an open question.</p>\n<h2>What to improve</h2>\n<p>Useful follow-ups include stronger behavioral deduplication, cross-task evaluation, and explicit accounting of model and verifier cost.</p>\n<h2>Connections</h2>\n<p>The relation atlas records only method-level links supported by the paper's method or experiments.</p>\n"
     },
     {
+      "id": "optimai",
+      "short_title": "OptimAI",
+      "title": "OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents",
+      "authors": [
+        "Raghav Thind",
+        "Youran Sun",
+        "Ling Liang",
+        "Haizhao Yang"
+      ],
+      "year": 2026,
+      "date": "2026-06-01",
+      "venue": "Journal of Machine Learning",
+      "paper_url": "https://www.global-sci.com/galley-file/39630?download=1",
+      "institutions": [
+        "university-of-maryland"
+      ],
+      "primary_dimension": "search",
+      "dimensions": [
+        "search",
+        "feedback"
+      ],
+      "problems": [
+        "Optimization Modeling",
+        "Combinatorial Optimization"
+      ],
+      "featured": false,
+      "summary": "OptimAI generates optimization formulations and solver code from natural language, using specialized agents and UCB-inspired scheduling to allocate debugging across alternative plans.",
+      "body_html": "<h2>Why it matters</h2>\n<p>Real objectives such as delivery time or risk are rarely written as mathematical programs. A user must pick a formulation and a solver, and the choice changes solution quality and compute cost. OptimAI asks how far LLM agents can carry this step from a plain-language description.</p>\n<h2>Core method</h2>\n<p>A formulator extracts variables, objectives, constraints and problem type from the description. A planner proposes alternative solution strategies, including solver selection and implementation details. Each plan becomes a branch containing generated Python code and execution results. The design target is a task-specific formulation and solver program, often built around existing optimization tools, rather than a learned solver or a population of reusable heuristics.</p>\n<p>The decider initially scores plans. When code fails, the code critic diagnoses the execution result and supplies a revised score and repair instructions. A UCB-inspired scheduler combines the stored branch score with an exploration bonus based on debugging counts, then selects a branch for the coder to revise. The score changes as the program changes. It is not a stationary reward estimate with an ordinary bandit guarantee.</p>\n<p>A verifier checks the resulting solution before termination. The appendix specifies a limit of 20 debugging attempts per plan. Roles can share one LLM or use different models. The workflow uses inference-time prompting and execution feedback, not reinforcement learning to train those models.</p>\n<h2>Contributions</h2>\n<ul>\n<li>A plan-before-code agent pipeline for optimization modeling.</li>\n<li>UCB-inspired debug scheduling over alternative formulation and solver branches.</li>\n<li>Experiments separating fixed-model results, heterogeneous role assignments and debugging efficiency.</li>\n</ul>\n<h2>Strengths and limitations</h2>\n<p>Evaluation covers 67 NLP4LP and 605 Optibench problems. The best NLP4LP accuracy is 88.1% with GPT-4o and an o1-mini planner. The reported 82.3% overall Optibench accuracy uses DeepSeek-R1. These are different configurations. Pass@1 means one complete pipeline run, including internal debugging, not one model call.</p>\n<p>On a hard subset of 13 Optibench problems, UCB scheduling reduces average token use from 64,552 to 18,072 compared with round-robin scheduling while both achieve 69% accuracy. The paper's productivity metric is generated code lines per 1,000 tokens, not correctness, runtime or solved instances. OptimAI still costs more tokens than the simpler Optibench pipeline on that subset.</p>\n<p>The TSP, scheduling and set covering results are illustrative cases rather than systematic benchmarks. In particular, the TSP example includes an extra user hint and web-assisted solver selection, with Concorde performing the final search. Executable code is not sufficient evidence of a correct formulation, and the reported answer checks do not establish formulation equivalence.</p>\n<h2>What to improve</h2>\n<p>Add formulation-equivalence checks, larger industrial instances and matched end-to-end budgets. Measure the reliability of critic scores and constraint verification separately from whether generated code runs. Report solver time alongside all model calls when comparing planning policies.</p>\n<h2>Connections</h2>\n<p>The <a href=\"../or-survey/index.md\">OR survey</a>, Section 3.1.2, explicitly discusses OptimAI as an error-correction approach that switches among alternative solutions during debugging. This is a documented contextualization, not method inheritance. The survey cites the April 2025 preprint. This entry uses the June 2026 acceptance month recorded by the <a href=\"https://www.global-sci.com/jml/article/view/24862\">journal</a>, which precedes its September online publication.</p>\n"
+    },
+    {
       "id": "pattern-gen",
       "short_title": "PatternGen",
       "title": "LLM-Evolved Pattern Generators for Optimal Classical Planning",
@@ -8976,6 +9027,40 @@
       "featured": false,
       "summary": "The two-stage AST operator deliberately permits structural disruption before repairing candidates into executable heuristics.",
       "body_html": "<h2>Why it matters</h2>\n<p>Requiring every intermediate program to execute makes variation safe but conservative. Potentially useful structural changes may need to pass through an invalid intermediate form, a region that normal LLM mutation immediately rejects. This paper treats validity as a search boundary rather than only an engineering constraint.</p>\n<h2>Core method</h2>\n<p>In stage one, parent heuristics are parsed into abstract syntax trees and subjected to structural crossover and mutation. These operations intentionally allow invalid intermediate code, called I-Code. In stage two, the LLM receives the disrupted structure and is asked only to repair it into an executable heuristic. The separation prevents pretrained semantic habits from suppressing structural exploration at the mutation step.</p>\n<p>The operator is inserted into EoH-S and evaluated on TSP and online bin packing. Results and ablations compare convergence, final performance, and the effect of the two stages.</p>\n<h2>Contributions</h2>\n<ul>\n<li>A two-stage variation operator separating structural perturbation from semantic repair.</li>\n<li>I-Code as an explicit mechanism for crossing validity-induced boundaries.</li>\n<li>Evidence that the operator improves an existing LLM-AHD framework on two tasks.</li>\n</ul>\n<h2>Strengths and limitations</h2>\n<p>AST edits are language-aware and more controllable than arbitrary text corruption. Their effectiveness depends on repair success, so additional LLM calls and discarded candidates may offset search gains. Two scoring-function tasks do not yet show that the method scales to multi-file or typed programs.</p>\n<h2>What to improve</h2>\n<p>Use typed AST constraints to control destructive edits, report repair cost and invalidity rates, and test whether the operator reaches behaviorally novel regions rather than merely syntactically different code.</p>\n<h2>Connections</h2>\n<p>The work modifies the variation operator inside EoH-S. It complements BehaveSim: AST mutation expands structural diversity, while behavioral similarity can test whether that structural diversity produces genuinely different algorithms.</p>\n"
+    },
+    {
+      "id": "autosr",
+      "short_title": "AutoSR",
+      "title": "AutoSR: Automatic Symbolic Regression by Searching Research States",
+      "authors": [
+        "Kejia Zhang",
+        "Youran Sun",
+        "Xinyu Ren",
+        "Chugang Yi",
+        "Haizhao Yang"
+      ],
+      "year": 2026,
+      "date": "2026-08-01",
+      "venue": "arXiv",
+      "paper_url": "https://arxiv.org/pdf/2608.16876",
+      "code_url": "https://github.com/AutoResearch-Factory/AutoSR",
+      "institutions": [
+        "university-of-maryland",
+        "cuhk"
+      ],
+      "primary_dimension": "search",
+      "dimensions": [
+        "search",
+        "feedback",
+        "design-object"
+      ],
+      "problems": [
+        "Symbolic Regression",
+        "Scientific Equation Discovery"
+      ],
+      "featured": false,
+      "summary": "AutoSR uses proposer and reviewer agents with progressive-widening MCTS to search candidate equations together with branch-specific experiments, failures and review feedback.",
+      "body_html": "<h2>Why it matters</h2>\n<p>Finite, noisy data often admit several expressions that fit equally well but behave very differently outside the observed range. A search that keeps only the formula and its score loses the reasoning and evidence that should decide what to try next.</p>\n<h2>Core method</h2>\n<p>The input is a symbolic regression task with data, scientific requirements and a compute budget. Each research state stores a candidate equation, its motivation, experimental artifacts, review, score and parent. An <code>ansatz.md</code> file indexes the investigation. A proposer inherits the current branch's ancestry, not every sibling's history, and can write and execute code, fit coefficients, test transformations or call existing symbolic regression packages. The designed artifact is an equation and its supporting investigation, not a new general-purpose regression algorithm.</p>\n<p>A separate reviewer reruns important calculations and checks residuals, parameter choices, leakage and compliance with the task. Reviewer scores become empirical percentile rewards as completed states accumulate. Progressive widening controls how many child investigations can be opened. A pending-aware UCT rule accounts for both completed and running work when choosing where to spend the next search budget.</p>\n<p>A parallel actor and reviewer loop tries conventional symbolic regression tools. Final synthesis compares strong candidates from both processes and produces a leading equation, alternatives and an evidence report. Mandatory scientific requirements remain eligibility conditions rather than errors that can be offset by a good numerical fit.</p>\n<h2>Contributions</h2>\n<ul>\n<li>Research-space symbolic regression, where the search keeps the scientific record of each branch.</li>\n<li>Proposer and reviewer agents with pending-aware search allocation under PW-MCTS.</li>\n<li>An auditable final report for each discovered relation.</li>\n</ul>\n<h2>Strengths and limitations</h2>\n<p>The paper reports exact recovery on nine selected challenge cases using the same core procedure and agent roles. Three are cp3-bench equations not recovered by the 12 published systems in that benchmark. Six are structurally diverse equations selected from LSR-Transform. Ground-truth expressions are withheld during search and checked afterward for algebraic equivalence.</p>\n<p>These are one recovered trajectory per selected case, not a success rate over either complete benchmark. The LSR-Transform study does not provide direct per-task comparisons with other systems. Reported successful proposer-session times exclude failed branches, review and the parallel search, so they are not total discovery costs. Repeated-run reliability, budget-matched comparisons and component ablations remain open. A separate reviewer role does not guarantee independent judgment, and the authors cannot rule out memorized scientific knowledge.</p>\n<h2>What to improve</h2>\n<p>Evaluate repeated runs on newly constructed problems, noisy data and held-out domains. Report total tokens and wall time across all branches and agents. Ablate branch memory, reviewer feedback and the parallel conventional search to identify which parts drive recovery.</p>\n<h2>Connections</h2>\n<p><a href=\"../llm-sr/index.md\">LLM-SR</a> fits coefficients in executable equation skeletons and feeds high-scoring programs back through an island-based experience buffer. AutoSR instead retains branch-specific investigations and reviewer criticism, using review-derived rewards to allocate further work. This is a comparison of feedback and memory design, not a claim that AutoSR extends LLM-SR or outperforms it across a shared benchmark.</p>\n"
     },
     {
       "id": "bi-ezp",

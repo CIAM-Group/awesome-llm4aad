@@ -5,7 +5,7 @@ title: "AutoSR: Automatic Symbolic Regression by Searching Research States"
 authors:
   - "Kejia Zhang"
   - "Youran Sun"
-  - "Xingyu Ren"
+  - "Xinyu Ren"
   - "Chugang Yi"
   - "Haizhao Yang"
 year: 2026
@@ -25,7 +25,7 @@ problems:
   - "Symbolic Regression"
   - "Scientific Equation Discovery"
 featured: false
-summary: "AutoSR searches over research states that keep each candidate equation together with its motivation, computational probes, failed attempts and independent review, using proposer and reviewer agents under progressive-widening MCTS."
+summary: "AutoSR uses proposer and reviewer agents with progressive-widening MCTS to search candidate equations together with branch-specific experiments, failures and review feedback."
 ---
 
 ## Why it matters
@@ -34,22 +34,28 @@ Finite, noisy data often admit several expressions that fit equally well but beh
 
 ## Core method
 
-The search unit is a Research State: a candidate equation together with its motivation, computational probes, failed attempts and an independent review. A proposer agent extends a state, and a reviewer agent checks it. Progressive-widening Monte Carlo tree search (PW-MCTS) allocates compute across competing investigations. At the end, the system writes a report that explains the leading equation and the evidence for its selection.
+The input is a symbolic regression task with data, scientific requirements and a compute budget. Each research state stores a candidate equation, its motivation, experimental artifacts, review, score and parent. An `ansatz.md` file indexes the investigation. A proposer inherits the current branch's ancestry, not every sibling's history, and can write and execute code, fit coefficients, test transformations or call existing symbolic regression packages. The designed artifact is an equation and its supporting investigation, not a new general-purpose regression algorithm.
+
+A separate reviewer reruns important calculations and checks residuals, parameter choices, leakage and compliance with the task. Reviewer scores become empirical percentile rewards as completed states accumulate. Progressive widening controls how many child investigations can be opened. A pending-aware UCT rule accounts for both completed and running work when choosing where to spend the next search budget.
+
+A parallel actor and reviewer loop tries conventional symbolic regression tools. Final synthesis compares strong candidates from both processes and produces a leading equation, alternatives and an evidence report. Mandatory scientific requirements remain eligibility conditions rather than errors that can be offset by a good numerical fit.
 
 ## Contributions
 
 - Research-space symbolic regression, where the search keeps the scientific record of each branch.
-- Proposer–reviewer agents under PW-MCTS.
+- Proposer and reviewer agents with pending-aware search allocation under PW-MCTS.
 - An auditable final report for each discovered relation.
 
 ## Strengths and limitations
 
-AutoSR exactly recovers three cp3-bench equations that none of 12 published symbolic regression systems recovered, and six structurally diverse LSR-Transform equations from LLM-SRBench. MSE drops from 1e-6–1e-1 to 1e-19–1e-32 on the cp3-bench problems. All nine challenges use the same search procedure and agent roles. The authors note that memorized scientific knowledge cannot be ruled out on established benchmarks.
+The paper reports exact recovery on nine selected challenge cases using the same core procedure and agent roles. Three are cp3-bench equations not recovered by the 12 published systems in that benchmark. Six are structurally diverse equations selected from LSR-Transform. Ground-truth expressions are withheld during search and checked afterward for algebraic equivalence.
+
+These are one recovered trajectory per selected case, not a success rate over either complete benchmark. The LSR-Transform study does not provide direct per-task comparisons with other systems. Reported successful proposer-session times exclude failed branches, review and the parallel search, so they are not total discovery costs. Repeated-run reliability, budget-matched comparisons and component ablations remain open. A separate reviewer role does not guarantee independent judgment, and the authors cannot rule out memorized scientific knowledge.
 
 ## What to improve
 
-Evaluate on newly constructed problems and private domain data, and report compute cost per recovered equation.
+Evaluate repeated runs on newly constructed problems, noisy data and held-out domains. Report total tokens and wall time across all branches and agents. Ablate branch memory, reviewer feedback and the parallel conventional search to identify which parts drive recovery.
 
 ## Connections
 
-LLM-SR evolves executable equation skeletons and keeps high-scoring programs in an experience buffer. AutoSR keeps a full research record for each candidate and lets an independent reviewer shape the search.
+[LLM-SR](../llm-sr/index.md) fits coefficients in executable equation skeletons and feeds high-scoring programs back through an island-based experience buffer. AutoSR instead retains branch-specific investigations and reviewer criticism, using review-derived rewards to allocate further work. This is a comparison of feedback and memory design, not a claim that AutoSR extends LLM-SR or outperforms it across a shared benchmark.
