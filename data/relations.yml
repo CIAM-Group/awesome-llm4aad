@@ -2852,18 +2852,19 @@ relations:
       coding-agent repositories and branches through an archive, while its outer archive maintenance
       and parent selection remain fixed. The distinction identifies what agentic evolution actually
       changes.
-  - from: optimai
-    to: or-survey
+  - from: or-survey
+    to: optimai
     type: contextualizes
     dimension: feedback
     description: >-
-      The survey reviews OptimAI under error correction in automated formulation,
-      as a system that switches among alternative solutions during debugging.
+      Section 3.1.2 discusses OptimAI's switching between alternative solutions during
+      debugging as error correction in automated formulation. The survey cites the
+      2025 preprint, while this collection dates OptimAI by its later journal acceptance.
   - from: llm-sr
     to: autosr
     type: contrasts
     dimension: feedback
     description: >-
-      AutoSR keeps motivation, probes, failed attempts and independent review with
-      each candidate equation, while LLM-SR keeps high-scoring equation programs in
-      an experience buffer.
+      LLM-SR feeds high-scoring equation programs back through an island buffer after
+      coefficient fitting. AutoSR retains branch-specific investigations and reviewer
+      criticism, using review-derived rewards to allocate further research effort.
