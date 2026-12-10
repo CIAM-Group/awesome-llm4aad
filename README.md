@@ -222,7 +222,7 @@ Open a month to browse. The latest month is expanded.
 </details>
 
 <details>
-<summary><strong>2026.08 · 32 papers</strong></summary>
+<summary><strong>2026.08 · 33 papers</strong></summary>
 
 | Paper | Publication | Links |
 | :--- | :--- | :--- |
@@ -233,6 +233,7 @@ Open a month to browse. The latest month is expanded.
 | <a href="https://arxiv.org/pdf/2604.16420">Breaking Validity-Induced Boundaries to Expand Algorithm Search Space: A Two-Stage AST-Based Operator for LLM-Driven Automated Heuristic Evolution</a> | GECCO Companion 2026 | [Paper PDF](https://arxiv.org/pdf/2604.16420) · [Note](content/papers/ast-evo/index.md) |
 | <a href="https://arxiv.org/pdf/2608.15546">ATLAS: Scaffold-Free Algorithm Synthesis by LLMs via Embedding-Guided Quality-Diversity Search</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2608.15546) · [Note](content/papers/atlas/index.md) · [Code](https://github.com/Danial-Yazdani/ATLAS) |
 | <a href="https://arxiv.org/pdf/2608.03653">AutoSND: From Execution Evidence to Structural Policies for Automated Network Dismantling Heuristic Discovery</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2608.03653) · [Note](content/papers/autosnd/index.md) · [Code](https://github.com/MirrorNew/AutoSND) |
+| <a href="https://arxiv.org/pdf/2608.16876">AutoSR: Automatic Symbolic Regression by Searching Research States</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2608.16876) · [Note](content/papers/autosr/index.md) · [Code](https://github.com/AutoResearch-Factory/AutoSR) |
 | <a href="https://arxiv.org/pdf/2608.21927">Bi-EZP: LLM-Guided Bilevel Program Evolution for Ensemble Zero-Cost Proxy Discovery</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2608.21927) · [Note](content/papers/bi-ezp/index.md) · [Code](https://anonymous.4open.science/r/Bi-EZP-318D) |
 | <a href="https://ijcai.org/proceedings/2026/0451.pdf">Learning to Solve and Optimize by Evolving Code</a> | IJCAI 2026 | [Paper PDF](https://ijcai.org/proceedings/2026/0451.pdf) · [Note](content/papers/checkmate/index.md) · [Code](https://git-ainf.aau.at/checkmate/ijcai26) |
 | <a href="https://ijcai.org/proceedings/2026/0736.pdf">LLM-guided Cutting-plane Management for Mixed-integer Linear Programming</a> | IJCAI AI4Tech 2026 | [Paper PDF](https://ijcai.org/proceedings/2026/0736.pdf) · [Note](content/papers/cut-management/index.md) · [Code](https://github.com/BeeeeenWANG/LLM-guided-cutting-plane-management) |
@@ -481,7 +482,7 @@ Open a month to browse. The latest month is expanded.
 </details>
 
 <details>
-<summary><strong>2025.04 · 6 papers</strong></summary>
+<summary><strong>2025.04 · 7 papers</strong></summary>
 
 | Paper | Publication | Links |
 | :--- | :--- | :--- |
@@ -491,6 +492,7 @@ Open a month to browse. The latest month is expanded.
 | <a href="https://arxiv.org/pdf/2410.13213">LLMOPT: Learning to Define and Solve General Optimization Problems from Scratch</a> | ICLR 2025 | [Paper PDF](https://arxiv.org/pdf/2410.13213) · [Note](content/papers/llmopt/index.md) · [Code](https://github.com/caigaojiang/LLMOPT) |
 | <a href="https://arxiv.org/pdf/2409.16867">Multi-Objective Evolution of Heuristic Using Large Language Model</a> | AAAI 2025 | [Paper PDF](https://arxiv.org/pdf/2409.16867) · [Note](content/papers/meoh/index.md) · [Code](https://github.com/Optima-CityU/LLM4AD) |
 | <a href="https://arxiv.org/pdf/2407.09887">OptiBench Meets ReSocratic: Measure and Improve LLMs for Optimization Modeling</a> | ICLR 2025 | [Paper PDF](https://arxiv.org/pdf/2407.09887) · [Note](content/papers/optibench/index.md) · [Code](https://github.com/yangzhch6/ReSocratic) |
+| <a href="https://arxiv.org/pdf/2504.16918">OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents</a> | arXiv 2025 | [Paper PDF](https://arxiv.org/pdf/2504.16918) · [Note](content/papers/optimai/index.md) |
 
 </details>
 

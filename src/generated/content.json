@@ -2192,6 +2192,13 @@
       "short_name": "Hangzhou Normal",
       "initials": "HZNU",
       "accent": "#275d83"
+    },
+    "university-of-maryland": {
+      "name": "University of Maryland, College Park",
+      "short_name": "UMD",
+      "initials": "UMD",
+      "website": "https://umd.edu/",
+      "accent": "#b3282d"
     }
   },
   "relations": [
@@ -4749,6 +4756,20 @@
       "type": "contextualizes",
       "dimension": "design-object",
       "description": "The survey uses DGM to explain agents themselves as evolutionary artifacts. DGM modifies coding-agent repositories and branches through an archive, while its outer archive maintenance and parent selection remain fixed. The distinction identifies what agentic evolution actually changes."
+    },
+    {
+      "from": "optimai",
+      "to": "or-survey",
+      "type": "contextualizes",
+      "dimension": "feedback",
+      "description": "The survey reviews OptimAI under error correction in automated formulation, as a system that switches among alternative solutions during debugging."
+    },
+    {
+      "from": "llm-sr",
+      "to": "autosr",
+      "type": "contrasts",
+      "dimension": "feedback",
+      "description": "AutoSR keeps motivation, probes, failed attempts and independent review with each candidate equation, while LLM-SR keeps high-scoring equation programs in an experience buffer."
     }
   ],
   "papers": [
@@ -5135,6 +5156,36 @@
       "featured": false,
       "summary": "CEoH adds explicit problem context to EoH for optimization domains with little public heuristic knowledge.",
       "body_html": "<h2>Why it matters</h2>\n<p>Emerging optimization problems may have little public code or textbook knowledge in an LLM's pretraining corpus. A bare problem name is therefore a weak prompt. CEoH tests whether explicit domain context can make a smaller model useful without hand-designing the heuristic itself.</p>\n<h2>Core method</h2>\n<p>CEoH builds a contextual prompt containing the unit-load pre-marshalling process, state representation, legal moves, objective, and heuristic interface. Within that scaffold, EoH-style operators evolve natural-language ideas and code. Candidates are executed on instances and selected by their objective values.</p>\n<p>The case study compares contextualized evolution with original EoH prompting, including smaller language models with weak pretrained knowledge of this domain.</p>\n<h2>Contributions</h2>\n<ul>\n<li>A reproducible way to package scarce domain knowledge into an evolutionary prompt.</li>\n<li>Evidence that contextualization can partly compensate for limited pretrained domain knowledge.</li>\n<li>An application of LLM-AHD outside the usual routing and packing benchmarks.</li>\n</ul>\n<h2>Strengths and limitations</h2>\n<p>The paper isolates a practical bottleneck hidden by popular benchmarks. The evidence covers one problem, and a knowledgeable person must still decide which context matters. Extra context can also inject implementation bias into the search.</p>\n<h2>What to improve</h2>\n<p>Extract context automatically from simulator code and documentation, ablate each context component, and test the same recipe on other low-resource optimization domains.</p>\n<h2>Connections</h2>\n<p>CEoH specializes EoH for scarce-domain knowledge. A-CEoH later shifts the augmentation target from problem description to the surrounding host algorithm.</p>\n"
+    },
+    {
+      "id": "optimai",
+      "short_title": "OptimAI",
+      "title": "OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents",
+      "authors": [
+        "Raghav Thind",
+        "Youran Sun",
+        "Ling Liang",
+        "Haizhao Yang"
+      ],
+      "year": 2025,
+      "date": "2025-04-01",
+      "venue": "arXiv",
+      "paper_url": "https://arxiv.org/pdf/2504.16918",
+      "institutions": [
+        "university-of-maryland"
+      ],
+      "primary_dimension": "search",
+      "dimensions": [
+        "search",
+        "feedback"
+      ],
+      "problems": [
+        "Optimization Modeling",
+        "Combinatorial Optimization"
+      ],
+      "featured": false,
+      "summary": "OptimAI turns natural-language optimization problems into formulations and solver code with formulator, planner, coder and code-critic agents, and uses UCB-based debug scheduling to switch between alternative solution plans.",
+      "body_html": "<h2>Why it matters</h2>\n<p>Real objectives such as delivery time or risk are rarely written as mathematical programs. A user must pick a formulation and a solver, and the choice changes solution quality and compute cost. OptimAI asks how far LLM agents can carry this step from a plain-language description.</p>\n<h2>Core method</h2>\n<p>A formulator translates the description into a mathematical formulation. A planner writes several solution plans before any code exists. A coder implements a plan and runs it, and a code critic reads the execution feedback and guides the next revision. UCB-based debug scheduling treats the plans as arms: it keeps debugging a promising plan and switches to another plan when feedback is poor. Each role can use a different LLM.</p>\n<h2>Contributions</h2>\n<ul>\n<li>A plan-before-code agent pipeline for optimization modeling.</li>\n<li>UCB-based debug scheduling over alternative plans.</li>\n<li>Evidence that mixing heterogeneous LLMs across roles helps.</li>\n</ul>\n<h2>Strengths and limitations</h2>\n<p>OptimAI reaches 88.1% accuracy on NLP4LP and 82.3% on OptiBench. This cuts the error rate by 58% and 52% relative to the prior best results. In the ablations, removing the planner reduces productivity 5.8×, removing the code critic reduces it 3.1×, and UCB scheduling adds a 3.3× gain. On hard OptiBench problems it uses more tokens than the OptiBench pipeline and solves more problems. The benchmarks score final answers, so the formulation itself is checked only indirectly.</p>\n<h2>What to improve</h2>\n<p>Add formulation-equivalence checks, larger industrial instances with real data tables, and cost reporting across solver backends.</p>\n<h2>Connections</h2>\n<p>OptimAI evaluates on OptiBench and compares with its pipeline directly. OptiBench improves a single model with ReSocratic synthetic data, while OptimAI keeps general LLMs and searches over plans at inference time. The OR survey discusses OptimAI under error correction in automated formulation.</p>\n"
     },
     {
       "id": "hsevo",
@@ -8976,6 +9027,40 @@
       "featured": false,
       "summary": "The two-stage AST operator deliberately permits structural disruption before repairing candidates into executable heuristics.",
       "body_html": "<h2>Why it matters</h2>\n<p>Requiring every intermediate program to execute makes variation safe but conservative. Potentially useful structural changes may need to pass through an invalid intermediate form, a region that normal LLM mutation immediately rejects. This paper treats validity as a search boundary rather than only an engineering constraint.</p>\n<h2>Core method</h2>\n<p>In stage one, parent heuristics are parsed into abstract syntax trees and subjected to structural crossover and mutation. These operations intentionally allow invalid intermediate code, called I-Code. In stage two, the LLM receives the disrupted structure and is asked only to repair it into an executable heuristic. The separation prevents pretrained semantic habits from suppressing structural exploration at the mutation step.</p>\n<p>The operator is inserted into EoH-S and evaluated on TSP and online bin packing. Results and ablations compare convergence, final performance, and the effect of the two stages.</p>\n<h2>Contributions</h2>\n<ul>\n<li>A two-stage variation operator separating structural perturbation from semantic repair.</li>\n<li>I-Code as an explicit mechanism for crossing validity-induced boundaries.</li>\n<li>Evidence that the operator improves an existing LLM-AHD framework on two tasks.</li>\n</ul>\n<h2>Strengths and limitations</h2>\n<p>AST edits are language-aware and more controllable than arbitrary text corruption. Their effectiveness depends on repair success, so additional LLM calls and discarded candidates may offset search gains. Two scoring-function tasks do not yet show that the method scales to multi-file or typed programs.</p>\n<h2>What to improve</h2>\n<p>Use typed AST constraints to control destructive edits, report repair cost and invalidity rates, and test whether the operator reaches behaviorally novel regions rather than merely syntactically different code.</p>\n<h2>Connections</h2>\n<p>The work modifies the variation operator inside EoH-S. It complements BehaveSim: AST mutation expands structural diversity, while behavioral similarity can test whether that structural diversity produces genuinely different algorithms.</p>\n"
+    },
+    {
+      "id": "autosr",
+      "short_title": "AutoSR",
+      "title": "AutoSR: Automatic Symbolic Regression by Searching Research States",
+      "authors": [
+        "Kejia Zhang",
+        "Youran Sun",
+        "Xingyu Ren",
+        "Chugang Yi",
+        "Haizhao Yang"
+      ],
+      "year": 2026,
+      "date": "2026-08-01",
+      "venue": "arXiv",
+      "paper_url": "https://arxiv.org/pdf/2608.16876",
+      "code_url": "https://github.com/AutoResearch-Factory/AutoSR",
+      "institutions": [
+        "university-of-maryland",
+        "cuhk"
+      ],
+      "primary_dimension": "search",
+      "dimensions": [
+        "search",
+        "feedback",
+        "design-object"
+      ],
+      "problems": [
+        "Symbolic Regression",
+        "Scientific Equation Discovery"
+      ],
+      "featured": false,
+      "summary": "AutoSR searches over research states that keep each candidate equation together with its motivation, computational probes, failed attempts and independent review, using proposer and reviewer agents under progressive-widening MCTS.",
+      "body_html": "<h2>Why it matters</h2>\n<p>Finite, noisy data often admit several expressions that fit equally well but behave very differently outside the observed range. A search that keeps only the formula and its score loses the reasoning and evidence that should decide what to try next.</p>\n<h2>Core method</h2>\n<p>The search unit is a Research State: a candidate equation together with its motivation, computational probes, failed attempts and an independent review. A proposer agent extends a state, and a reviewer agent checks it. Progressive-widening Monte Carlo tree search (PW-MCTS) allocates compute across competing investigations. At the end, the system writes a report that explains the leading equation and the evidence for its selection.</p>\n<h2>Contributions</h2>\n<ul>\n<li>Research-space symbolic regression, where the search keeps the scientific record of each branch.</li>\n<li>Proposer–reviewer agents under PW-MCTS.</li>\n<li>An auditable final report for each discovered relation.</li>\n</ul>\n<h2>Strengths and limitations</h2>\n<p>AutoSR exactly recovers three cp3-bench equations that none of 12 published symbolic regression systems recovered, and six structurally diverse LSR-Transform equations from LLM-SRBench. MSE drops from 1e-6–1e-1 to 1e-19–1e-32 on the cp3-bench problems. All nine challenges use the same search procedure and agent roles. The authors note that memorized scientific knowledge cannot be ruled out on established benchmarks.</p>\n<h2>What to improve</h2>\n<p>Evaluate on newly constructed problems and private domain data, and report compute cost per recovered equation.</p>\n<h2>Connections</h2>\n<p>LLM-SR evolves executable equation skeletons and keeps high-scoring programs in an experience buffer. AutoSR keeps a full research record for each candidate and lets an independent reviewer shape the search.</p>\n"
     },
     {
       "id": "bi-ezp",
