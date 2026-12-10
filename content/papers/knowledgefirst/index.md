@@ -28,7 +28,7 @@ summary: "This paper makes reusable algorithmic knowledge, rather than code alon
 
 ## Why it matters
 
-Most AHD systems search executable programs and summarize insights afterward. That bottom-up loop can lose the principle behind a useful implementation and makes transfer difficult. This work reverses the direction: evolve explicit knowledge first, then generate code to test it.
+Most AAD systems search executable programs and summarize insights afterward. That bottom-up loop can lose the principle behind a useful implementation and makes transfer difficult. This work reverses the direction: evolve explicit knowledge first, then generate code to test it.
 
 ## Core method
 
@@ -38,7 +38,7 @@ Experiments span combinatorial optimization and tasks beyond it, measuring disco
 
 ## Contributions
 
-- A top-down AHD formulation with knowledge as the primary state.
+- A top-down AAD formulation with knowledge as the primary state.
 - A distortion-compression account of reusable algorithmic hypotheses.
 - Population, tree, and hybrid implementations tested for transfer.
 

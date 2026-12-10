@@ -10,10 +10,10 @@ const navItems = [
 export function SiteHeader() {
   return (
     <header className="site-header">
-      <NavLink to="/" className="wordmark" aria-label="AHD Papers home">
+      <NavLink to="/" className="wordmark" aria-label="AAD Papers home">
         <span className="wordmark__mark"><GitFork size={20} strokeWidth={1.6} aria-hidden="true" /></span>
         <span>
-          <strong>AHD Papers</strong>
+          <strong>AAD Papers</strong>
         </span>
       </NavLink>
       <nav className="primary-nav" aria-label="Primary navigation">

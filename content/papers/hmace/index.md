@@ -29,7 +29,7 @@ summary: "HMACE assigns proposal, generation, evaluation, and reflection to spec
 
 ## Why it matters
 
-Monolithic AHD prompts mix planning, coding, judging, and memory into one role. That encourages repeated ideas and weak use of prior evaluations. HMACE treats the evolutionary generation as an organization of specialized agents with explicit information flow.
+Monolithic AAD prompts mix planning, coding, judging, and memory into one role. That encourages repeated ideas and weak use of prior evaluations. HMACE treats the evolutionary generation as an organization of specialized agents with explicit information flow.
 
 ## Core method
 
@@ -53,4 +53,4 @@ Ablate role merging under equal tokens, test heterogeneous model assignments, an
 
 ## Connections
 
-HMACE adds organizational structure and memory to evolutionary AHD. AFL also uses specialized agents, but for end-to-end constrained solver construction rather than population evolution.
+HMACE adds organizational structure and memory to evolutionary AAD. AFL also uses specialized agents, but for end-to-end constrained solver construction rather than population evolution.

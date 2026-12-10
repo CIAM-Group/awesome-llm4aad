@@ -32,7 +32,7 @@ Multi-objective local search depends on operators whose effects interact. Optimi
 
 ## Core method
 
-E2OC represents design as an MDP and uses Monte Carlo Tree Search to explore operator strategies. At each node, an underlying LLM-AHD method proposes or modifies code. Operator rotation changes assignments and reveals whether performance comes from a particular operator or its ensemble role. Multi-objective indicators provide rewards for tree backpropagation.
+E2OC represents design as an MDP and uses Monte Carlo Tree Search to explore operator strategies. At each node, an underlying LLM-AAD method proposes or modifies code. Operator rotation changes assignments and reveals whether performance comes from a particular operator or its ensemble role. Multi-objective indicators provide rewards for tree backpropagation.
 
 The framework is evaluated across different objective counts against independently designed operators and existing multi-objective search baselines.
 
@@ -40,7 +40,7 @@ The framework is evaluated across different objective counts against independent
 
 - A planning formulation for jointly designing interdependent operators.
 - Operator rotation to evaluate role and configuration effects.
-- A wrapper capable of using several AHD methods as lower-level designers.
+- A wrapper capable of using several AAD methods as lower-level designers.
 
 ## Strengths and limitations
 

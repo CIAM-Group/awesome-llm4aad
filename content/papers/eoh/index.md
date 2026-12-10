@@ -45,12 +45,12 @@ Hand-designed heuristics encode years of domain experience but are expensive to 
 
 The framework alternates between exploration and exploitation operators. The LLM generates a thought, translates it into code, and evaluates the resulting heuristic. Strong candidates provide material for later prompts, while the evolutionary population keeps multiple candidate ideas alive. The algorithm therefore searches in a mixed space of language-level reasoning and executable behavior.
 
-Experiments cover TSP, online bin packing, and flow-shop scheduling. EoH reports strong results under a relatively small number of LLM queries and studies how generated heuristics compare with hand-crafted baselines and other AHD systems.
+Experiments cover TSP, online bin packing, and flow-shop scheduling. EoH reports strong results under a relatively small number of LLM queries and studies how generated heuristics compare with hand-crafted baselines and other AAD systems.
 
 ## Contributions
 
 - A co-evolutionary representation that keeps ideas and code connected.
-- Explicit exploration/exploitation prompt strategies for LLM-based AHD.
+- Explicit exploration/exploitation prompt strategies for LLM-based AAD.
 - An empirical demonstration across several combinatorial optimization tasks.
 
 ## Strengths and limitations

@@ -37,7 +37,7 @@ This is a literature synthesis rather than a new executable search loop. Its org
 
 - A broad organization of LLM roles in operations research.
 - Coverage of optimization modeling, search, code generation, and evaluation.
-- A boundary map for deciding which OR papers belong in an AHD atlas.
+- A boundary map for deciding which OR papers belong in an AAD atlas.
 
 ## Strengths and limitations
 

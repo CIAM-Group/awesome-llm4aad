@@ -26,7 +26,7 @@ summary: "This work applies LLM-enabled algorithm design to joint port selection
 
 ## Why it matters
 
-Joint fluid-antenna port selection and beamforming creates a large, coupled, non-convex search problem. Hand-designed methods are expensive and often decouple decisions that should interact. The paper is a useful test of whether LLM-AHD transfers beyond standard routing and packing benchmarks into a constrained communications system.
+Joint fluid-antenna port selection and beamforming creates a large, coupled, non-convex search problem. Hand-designed methods are expensive and often decouple decisions that should interact. The paper is a useful test of whether LLM-AAD transfers beyond standard routing and packing benchmarks into a constrained communications system.
 
 ## Core method
 
@@ -36,7 +36,7 @@ Simulations compare the evolved methods with conventional genetic search, deep-l
 
 ## Contributions
 
-- Applies executable LLM-AHD to a domain-specific, coupled wireless optimization problem.
+- Applies executable LLM-AAD to a domain-specific, coupled wireless optimization problem.
 - Compares component improvement with full heuristic generation from scratch.
 - Produces the AutoPort heuristic and reports its implementation explicitly.
 

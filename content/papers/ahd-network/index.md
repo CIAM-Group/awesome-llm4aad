@@ -1,6 +1,6 @@
 ---
 id: ahd-network
-short_title: "AHD-Network"
+short_title: "AAD-Network"
 title: "Automated Heuristic Design for Network Operations"
 authors:
   - "Reza Namvar"
@@ -32,15 +32,15 @@ summary: "This work transfers LLM-based automated heuristic design into network 
 
 ## Why it matters
 
-Network heuristics are embedded in production systems and are difficult to redesign safely. The paper examines which parts of an AHD loop must change when evaluation is noisy, expensive, and tied to systems constraints.
+Network heuristics are embedded in production systems and are difficult to redesign safely. The paper examines which parts of an AAD loop must change when evaluation is noisy, expensive, and tied to systems constraints.
 
 ## Core method
 
-The authors map the AHD workflow onto a 5G decoding task and discuss integration issues such as domain representation, noisy measurements, and incomplete implementations. Initial generated heuristics reach parity with established production solutions.
+The authors map the AAD workflow onto a 5G decoding task and discuss integration issues such as domain representation, noisy measurements, and incomplete implementations. Initial generated heuristics reach parity with established production solutions.
 
 ## Contributions
 
-- A concrete integration study for AHD in networking.
+- A concrete integration study for AAD in networking.
 - A production-oriented discussion of evaluation and deployment constraints.
 - An initial LDPC-decoding implementation and comparison.
 

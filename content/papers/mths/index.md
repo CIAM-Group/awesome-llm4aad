@@ -28,13 +28,13 @@ summary: "MTHS separates task-independent metaheuristics from task-specific prog
 
 ## Why it matters
 
-Task-by-task AHD tends to discover one-off code even when problems share reusable search principles. MTHS asks whether an LLM can evolve a task-independent metaheuristic at one level and instantiate it differently for each task at another.
+Task-by-task AAD tends to discover one-off code even when problems share reusable search principles. MTHS asks whether an LLM can evolve a task-independent metaheuristic at one level and instantiate it differently for each task at another.
 
 ## Core method
 
 The representation separates a high-level metaheuristic description from task-specific executable programs. Cross-task search evolves the shared strategy using evidence from several tasks, while within-task search refines implementations and returns useful lessons upward. Elite knowledge moves between levels without forcing identical code interfaces.
 
-The reported study spans several combinatorial-optimization tasks, compares with hand-designed and LLM-AHD baselines, and tests whether evolved metaheuristics transfer to related held-out settings.
+The reported study spans several combinatorial-optimization tasks, compares with hand-designed and LLM-AAD baselines, and tests whether evolved metaheuristics transfer to related held-out settings.
 
 ## Contributions
 

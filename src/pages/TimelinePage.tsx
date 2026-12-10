@@ -34,7 +34,7 @@ export function TimelinePage() {
     <div className="timeline-page">
       <section className="atlas-intro">
         <div className="atlas-intro__copy">
-          <p className="eyebrow">Automatic heuristic design</p>
+          <p className="eyebrow">Automatic algorithm design</p>
           <h1>Paper Timeline</h1>
           <p className="atlas-intro__lede">Track how LLMs design, search, and improve algorithms.</p>
         </div>

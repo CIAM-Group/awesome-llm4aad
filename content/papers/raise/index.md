@@ -33,11 +33,11 @@ Methods such as EoH and ReEvo fit a fixed training set and can fail under distri
 
 ## Core method
 
-Robust AHD is cast as a constrained minimax over an epsilon-ball around the nominal set S: outer maximize heuristic quality; inner minimize on hard instances in that ball. This is a practical instance-level stand-in for distributionally robust optimization.
+Robust AAD is cast as a constrained minimax over an epsilon-ball around the nominal set S: outer maximize heuristic quality; inner minimize on hard instances in that ball. This is a practical instance-level stand-in for distributionally robust optimization.
 
 ![RAISE robust objective](./images/robust-objective.jpg)
 
-*Equation 1: epsilon near 0 recovers standard AHD on S; larger epsilon forces worse-case robustness. Source: Liu et al., RAISE; see the [arXiv paper](https://arxiv.org/abs/2606.31801).*
+*Equation 1: epsilon near 0 recovers standard AAD on S; larger epsilon forces worse-case robustness. Source: Liu et al., RAISE; see the [arXiv paper](https://arxiv.org/abs/2606.31801).*
 
 ![RAISE framework overview](./images/paper-cover.jpg)
 
@@ -48,9 +48,9 @@ Robust AHD is cast as a constrained minimax over an epsilon-ball around the nomi
 
 ## Contributions
 
-- Instance-level robust AHD over an epsilon-ball, as an operational DRO-style objective for LLM-AHD.
+- Instance-level robust AAD over an epsilon-ball, as an operational DRO-style objective for LLM-AAD.
 - Bi-level RAISE: LLM outer evolution with LLM-free adversarial search (basis mixture + boundary projection).
-- Strong OOD results on OBP, OJSP, and OVRP from five nominal instances; prior LLM-AHD methods can degrade sharply (up to about 19× on some OBP settings).
+- Strong OOD results on OBP, OJSP, and OVRP from five nominal instances; prior LLM-AAD methods can degrade sharply (up to about 19× on some OBP settings).
 
 ![RAISE OBP robustness under distribution shift](./images/figure-2-obp-results.png)
 

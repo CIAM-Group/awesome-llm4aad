@@ -61,4 +61,4 @@ Publish metric components beside the aggregate, add wall-clock and evaluator-cal
 
 ## Connections
 
-HeuriGym is evaluation infrastructure rather than an AHD method. It complements the EPS Benchmark by testing agentic heuristic crafting across a broader shared interface.
+HeuriGym is evaluation infrastructure rather than an AAD method. It complements the EPS Benchmark by testing agentic heuristic crafting across a broader shared interface.

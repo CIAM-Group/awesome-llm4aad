@@ -1115,7 +1115,7 @@ relations:
     type: adapts
     dimension: scope
     description: >-
-      AHD-Network adapts LLM-based heuristic design to noisy production constraints
+      AAD-Network adapts LLM-based heuristic design to noisy production constraints
       in 5G decoding, where each candidate requires costly system evaluation.
   - from: eoh
     to: ars
@@ -1277,7 +1277,7 @@ relations:
     type: contextualizes
     dimension: design-object
     description: >-
-      The AHD survey provides context for Successor-Generator's problem-level
+      The AAD survey provides context for Successor-Generator's problem-level
       LLM-synthesized heuristic and planner integration.
   - from: reevo
     to: trajevo
@@ -1377,7 +1377,7 @@ relations:
     type: extends
     dimension: feedback
     description: >-
-      MEMOIR extends tree-based AHD with branch-local and global memory for
+      MEMOIR extends tree-based AAD with branch-local and global memory for
       transferring useful discoveries across search branches.
   - from: or-survey
     to: macro-order
@@ -1440,7 +1440,7 @@ relations:
     type: contextualizes
     dimension: design-object
     description: >-
-      The AHD survey provides context for PACE's primitive-level representation and
+      The AAD survey provides context for PACE's primitive-level representation and
       its attempt to preserve reusable code during executable program evolution.
   - from: eoh
     to: ahd-survey

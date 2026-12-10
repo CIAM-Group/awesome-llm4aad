@@ -27,7 +27,7 @@ summary: "Mutation Without Variation measures how repeated LLM program mutations
 
 ## Why it matters
 
-LLM evolution can appear exploratory while repeatedly returning to the same structures. This study isolates mutation dynamics so that future AHD systems can distinguish genuine diversity from surface-level edits.
+LLM evolution can appear exploratory while repeatedly returning to the same structures. This study isolates mutation dynamics so that future AAD systems can distinguish genuine diversity from surface-level edits.
 
 ## Core method
 

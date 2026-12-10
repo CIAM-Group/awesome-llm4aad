@@ -28,7 +28,7 @@ summary: "Latent Heuristic Search moves automated algorithm design from discrete
 
 ## Why it matters
 
-Program syntax is discrete, so evolutionary AHD cannot directly use gradients from a performance predictor. LHS asks whether learned continuous geometry can make nearby search steps meaningful while a frozen LLM still decodes the final artifact into executable code.
+Program syntax is discrete, so evolutionary AAD cannot directly use gradients from a performance predictor. LHS asks whether learned continuous geometry can make nearby search steps meaningful while a frozen LLM still decodes the final artifact into executable code.
 
 ## Core method
 

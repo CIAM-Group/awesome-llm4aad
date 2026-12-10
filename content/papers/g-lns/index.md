@@ -28,13 +28,13 @@ summary: "G-LNS expands the design object from priority rules to complementary d
 
 ## Why it matters
 
-Many LLM-AHD systems generate a constructive priority function or tune a fixed local move. Those interfaces limit the reachable algorithm space. G-LNS asks the model to design destroy-and-repair behavior capable of larger structural changes.
+Many LLM-AAD systems generate a constructive priority function or tune a fixed local move. Those interfaces limit the reachable algorithm space. G-LNS asks the model to design destroy-and-repair behavior capable of larger structural changes.
 
 ## Core method
 
 The LLM generates executable destroy and repair heuristics inside a Large Neighborhood Search loop. Because one component's value depends on its partner, cooperative evaluation records pair performance in a synergy matrix. Selection uses both component evidence and compatibility while the host LNS repeatedly restructures candidate solutions.
 
-Experiments on TSP and CVRP compare generated LNS with constructive-rule and fixed-local-search AHD baselines, with ablations for cooperative evaluation.
+Experiments on TSP and CVRP compare generated LNS with constructive-rule and fixed-local-search AAD baselines, with ablations for cooperative evaluation.
 
 ![Framework overview](./G-LNS.png)
 
@@ -42,7 +42,7 @@ Experiments on TSP and CVRP compare generated LNS with constructive-rule and fix
 
 - Expands the artifact to complementary destroy and repair procedures.
 - A synergy-aware cooperative evaluation for paired components.
-- An open implementation of generative LNS within LLM-AHD.
+- An open implementation of generative LNS within LLM-AAD.
 
 ## Strengths and limitations
 

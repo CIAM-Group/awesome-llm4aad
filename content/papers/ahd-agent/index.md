@@ -28,17 +28,17 @@ summary: "AHD Agent learns a long-horizon heuristic-design policy from interacti
 
 ## Why it matters
 
-Fixed AHD workflows decide in advance what context the LLM receives and when it must generate code. AHD Agent instead trains the model to decide which evidence it needs from the solving environment before acting, turning heuristic design into a multi-turn tool-use problem.
+Fixed AAD workflows decide in advance what context the LLM receives and when it must generate code. AHD Agent instead trains the model to decide which evidence it needs from the solving environment before acting, turning heuristic design into a multi-turn tool-use problem.
 
 ## Core method
 
-The agent can propose a heuristic or call tools for instance analysis, AST/code inspection, and targeted evaluation evidence. A synthesized family of AHD environments supports reinforcement learning of this policy rather than training on a single fixed benchmark. Rewards come from executable heuristic performance while the trajectory teaches when information gathering is worth its cost.
+The agent can propose a heuristic or call tools for instance analysis, AST/code inspection, and targeted evaluation evidence. A synthesized family of AAD environments supports reinforcement learning of this policy rather than training on a single fixed benchmark. Rewards come from executable heuristic performance while the trajectory teaches when information gathering is worth its cost.
 
-Experiments cover eight domains, four held out during training. The 4B-parameter agent is compared with larger-model AHD baselines using quality, evaluator calls, and cost; the paper also studies model and inference scaling.
+Experiments cover eight domains, four held out during training. The 4B-parameter agent is compared with larger-model AAD baselines using quality, evaluator calls, and cost; the paper also studies model and inference scaling.
 
 ## Contributions
 
-- A tool-integrated state-aware AHD agent instead of a passive code generator.
+- A tool-integrated state-aware AAD agent instead of a passive code generator.
 - An environment-synthesis and agentic-RL pipeline for learning a reusable design policy.
 - Held-out-domain and evaluation-efficiency evidence for a compact model.
 

@@ -29,7 +29,7 @@ summary: AutoSND uses execution evidence to compile structural policies that gui
 
 ## Why it matters
 
-Most LLM-AHD systems rely on a single objective signal, which mixes "did this program get a good score?" with "why did this program get a good score?". Network dismantling programs in particular are bundles of interdependent signals (residual degree, local access, state updates) whose effectiveness depends on how they interact, not just on the final ranking. Treating only the final score leaves the search blind to the structure of the program, so similar-looking candidates are collapsed together and informative failures are discarded. AutoSND argues that execution evidence — quality, runtime, and execution-state traces — should be compiled into explicit structural policies that guide further search.
+Most LLM-AAD systems rely on a single objective signal, which mixes "did this program get a good score?" with "why did this program get a good score?". Network dismantling programs in particular are bundles of interdependent signals (residual degree, local access, state updates) whose effectiveness depends on how they interact, not just on the final ranking. Treating only the final score leaves the search blind to the structure of the program, so similar-looking candidates are collapsed together and informative failures are discarded. AutoSND argues that execution evidence — quality, runtime, and execution-state traces — should be compiled into explicit structural policies that guide further search.
 
 ## Core method
 

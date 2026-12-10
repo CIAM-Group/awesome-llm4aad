@@ -30,7 +30,7 @@ summary: "CALM co-evolves candidate algorithms and the language model that propo
 
 ## Why it matters
 
-Prompt-based AHD changes the text shown to a fixed generator but never teaches the generator from accumulated evaluations. CALM asks whether the LLM itself can adapt online so that high-quality heuristic regions become more likely under its proposal distribution.
+Prompt-based AAD changes the text shown to a fixed generator but never teaches the generator from accumulated evaluations. CALM asks whether the LLM itself can adapt online so that high-quality heuristic regions become more likely under its proposal distribution.
 
 ## Core method
 
