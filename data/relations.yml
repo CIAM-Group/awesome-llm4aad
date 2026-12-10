@@ -2852,3 +2852,18 @@ relations:
       coding-agent repositories and branches through an archive, while its outer archive maintenance
       and parent selection remain fixed. The distinction identifies what agentic evolution actually
       changes.
+  - from: optimai
+    to: or-survey
+    type: contextualizes
+    dimension: feedback
+    description: >-
+      The survey reviews OptimAI under error correction in automated formulation,
+      as a system that switches among alternative solutions during debugging.
+  - from: llm-sr
+    to: autosr
+    type: contrasts
+    dimension: feedback
+    description: >-
+      AutoSR keeps motivation, probes, failed attempts and independent review with
+      each candidate equation, while LLM-SR keeps high-scoring equation programs in
+      an experience buffer.
