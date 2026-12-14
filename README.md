@@ -375,11 +375,12 @@ Open a month to browse. The latest month is expanded.
 </details>
 
 <details>
-<summary><strong>2026.02 · 6 papers</strong></summary>
+<summary><strong>2026.02 · 7 papers</strong></summary>
 
 | Paper | Publication | Links |
 | :--- | :--- | :--- |
 | <a href="https://arxiv.org/pdf/2602.23092">Enhancing CVRP Solver through LLM-driven Automatic Heuristic Design</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2602.23092) · [Note](content/papers/enhancing-cvrp/index.md) |
+| <a href="https://arxiv.org/pdf/2602.17607">AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2602.17607) · [Note](content/papers/autonumerics/index.md) · [Code](https://github.com/Daviddjddu/Autonumerics) |
 | <a href="https://arxiv.org/pdf/2602.08253">G-LNS: Generative Large Neighborhood Search for LLM-Based Automatic Heuristic Design</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2602.08253) · [Note](content/papers/g-lns/index.md) · [Code](https://github.com/ZBoyn/G-LNS) |
 | <a href="https://arxiv.org/pdf/2602.16038">Heuristic Search as Language-Guided Program Optimization</a> | arXiv 2026 | [Paper PDF](https://arxiv.org/pdf/2602.16038) · [Note](content/papers/lago/index.md) |
 | <a href="https://arxiv.org/pdf/2602.09349">Large Language Models for Designing Participatory Budgeting Rules</a> | arXiv (Cornell University) 2026 | [Paper PDF](https://arxiv.org/pdf/2602.09349) · [Note](content/papers/participatory-rules/index.md) |
