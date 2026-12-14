@@ -2868,3 +2868,11 @@ relations:
       LLM-SR feeds high-scoring equation programs back through an island buffer after
       coefficient fitting. AutoSR retains branch-specific investigations and reviewer
       criticism, using review-derived rewards to allocate further research effort.
+  - from: autonumerics
+    to: pde-metasolvers
+    type: contrasts
+    dimension: design-object
+    description: >-
+      AutoNumerics generates complete classical PDE solvers from natural-language descriptions.
+      The PDE meta-solver system cites it and instead searches preconditioned linear-solver
+      configurations around pretrained neural components under six measured objectives.
