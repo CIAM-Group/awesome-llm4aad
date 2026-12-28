@@ -8964,6 +8964,41 @@
       "body_html": "<h2>Why it matters</h2>\n<p>A promising change to a mature SAT solver can initially run worse than its baseline. Discarding every such proposal immediately may prevent the search from refining or combining useful ideas. AESAT studies this problem inside Kissat rather than asking an LLM to solve SAT instances directly.</p>\n<h2>Core method</h2>\n<p>The search starts with a target C function, the surrounding solver, a set of coding guidelines and training instances. GPT-4.5 proposes an initial population of heuristic descriptions. For each individual, GPT proposes local changes and Claude implements them. The resulting solver is executed on the training instances, with timeouts penalized through PAR2. Local refinement retains the best neighbor and records its parent and measured performance.</p>\n<p>DeepSeek-R1 then combines selected parents into new functions. Population reduction considers measured performance, an LLM-assessed innovation score and randomness, while preserving the best measured individual. Ancestral code, descriptions and runtime results also feed a periodic update of the generation guidelines. These textual analyses guide proposals but do not replace solver execution as the performance test.</p>\n<p>The case study evolves the bandit rule that switches between branching heuristics in Kissat-MAB. It also modifies a VSIDS score-increment function. Section 4 traces how temporary switching bonuses, reward normalization and other changes are refined and recombined before becoming competitive.</p>\n<h2>Contributions</h2>\n<ul>\n<li>Combines local code refinement with multi-parent evolutionary exploration.</li>\n<li>Makes performance histories useful for both candidate generation and prompt revision.</li>\n<li>Tests generated solver components on SAT Competition datasets from 2022 through 2025.</li>\n</ul>\n<h2>Strengths and limitations</h2>\n<p>The experiments connect generated code to concrete solver behavior and compare several discovered functions with their baselines. However, training uses 60 instances drawn from the 2024 competition, so results on the full 2024 set are not wholly held out. Only some training improvements transfer to the full benchmark sets. The prompt-update analysis shows a trend across successive runs rather than a fully matched randomized intervention, which limits causal attribution. Reported model-call cost also does not replace accounting for lengthy solver evaluations.</p>\n<h2>What to improve</h2>\n<p>Separate training, selection and final test families. Compare local refinement, recombination and prompt adaptation under equal total evaluation and inference budgets. Release repeated independent search runs, including failed candidates and their runtime cost.</p>\n<h2>Connections</h2>\n<p><a href=\"../automodsat/index.md\">AutoModSAT</a> also searches solver-internal heuristics with execution feedback. Its modular interfaces, prompt-diversity optimization and single-parent evolutionary search differ from AESAT's local refinement and multi-parent recombination. This is a comparison of search mechanisms, not a claim that one framework implements the other.</p>\n"
     },
     {
+      "id": "agonalpha",
+      "short_title": "AgonAlpha",
+      "title": "AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search",
+      "authors": [
+        "Weicheng Ye",
+        "Youran Sun",
+        "Xingyu Ren",
+        "Shunyao Yu",
+        "Chugang Yi",
+        "Haizhao Yang"
+      ],
+      "year": 2026,
+      "date": "2026-08-01",
+      "venue": "NeurIPS Agenthon Workshop",
+      "paper_url": "https://arxiv.org/pdf/2608.11250",
+      "code_url": "https://github.com/AutoResearch-Factory/AgonAlpha",
+      "institutions": [
+        "cuhk",
+        "university-of-maryland"
+      ],
+      "primary_dimension": "search",
+      "dimensions": [
+        "search",
+        "feedback",
+        "design-object"
+      ],
+      "problems": [
+        "Alpha Discovery",
+        "Quantitative Finance"
+      ],
+      "featured": false,
+      "summary": "AgonAlpha generates executable trading signals, checks their simulation records and allocates the next round of experiments across competing ideas.",
+      "body_html": "<h2>Why it matters</h2>\n<p>An alpha is a rule for scoring stocks. Two similar formulas can produce different results if they use different inputs or simulation settings. When an LLM revises many formulas in parallel, a high score can easily end up attached to the wrong version. AgonAlpha keeps the rule, its rationale and its test records together so that a reviewer can check what actually ran.</p>\n<h2>Core method</h2>\n<p>A proposer reads the reports along one branch of the search tree and turns a hypothesis into 16 executable FASTEXPR formulas. WorldQuant BRAIN simulates each version. The proposer filters near duplicates, ranks the remaining formulas by absolute platform score and revises the stronger half. The planned rounds evaluate 16, 8, 4, 2 and 1 versions. The final choice can come from any eligible simulation, including an earlier round.</p>\n<p>The proposer freezes its report. A reviewer starts with a fresh context, checks the expression and settings against platform records and can rerun a simulation. A confirmed evidence failure, such as copying metrics from a different formula or using future inputs, sets the search reward to zero. Concerns about fragile results or unexplained constants remain visible as warnings. The platform assigns the performance grade.</p>\n<p>A Monte Carlo tree search scheduler chooses which branch receives another experiment. Progressive widening lets a branch gain more children as evidence accumulates. The scheduler counts work still running when allocating workers, permits one pending child per nonroot node and can start a new branch at the root if a path is busy. For a valid report, it converts the platform score to a percentile at completion and keeps that reward fixed.</p>\n<h2>Contributions</h2>\n<ul>\n<li>Links each proposed trading rule to its simulation records, reviewer findings and parent investigation.</li>\n<li>Splits the simulation budget between choosing a research direction and refining formulas within it. The halving schedule calls for 31 simulations compared with 80 for revising all 16 formulas through five rounds.</li>\n<li>Reports a deployment with ten concurrent pipelines using the same two role prompts, which total 101 lines.</li>\n</ul>\n<h2>Strengths and limitations</h2>\n<p>Five coauthors used six model backends. Of 60 submitted formulas, 17 received BRAIN's top grade, SPECTACULAR. The best submission reached Fitness 9.50 and Sharpe 3.48. <a href=\"https://arxiv.org/pdf/2608.11250#page=18\">Table 4</a> shows substantial variation across users. One received seven top grades in 23 submissions and another received none in six. These counts exclude proposals that never reached submission.</p>\n<p>All five deployments used the same US TOP3000 universe and the same 2019 to 2023 simulation window. The platform controls the scoring rules, but repeated search on that window can still overfit it. The paper reports entry into out-of-sample tracking without reporting subsequent performance. The <a href=\"https://github.com/AutoResearch-Factory/AgonAlpha\">public code</a> provides the search workflow. Replication requires a separate evaluator and access to the underlying data.</p>\n<h2>What to improve</h2>\n<p>Freeze the selected expressions before evaluating them on a later time window. With the same simulation budget, compare the full scheduler against one that ignores pending work. Track duplicate experiments, elapsed time and the fraction of reports with verified evidence errors.</p>\n<h2>Connections</h2>\n<p><a href=\"../autosr/index.md\">AutoSR</a> and AgonAlpha both appeared in August 2026. Both allocate parallel investigations with a search tree and retain a separate review for each proposal. They differ in what determines a branch's value. <a href=\"https://arxiv.org/pdf/2608.11250#page=9\">AgonAlpha, Section 4.4</a> fixes the percentile of a verified platform score when a trading rule finishes evaluation. <a href=\"https://arxiv.org/pdf/2608.16876#page=7\">AutoSR, Section 3.4</a> recomputes the percentiles of reviewer scores for scientific equations as new reviews arrive. In AutoSR, a branch's value can therefore change even when nobody revisits it.</p>\n"
+    },
+    {
       "id": "ai4ai-bench",
       "short_title": "AI4AI-Bench",
       "title": "AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement",
@@ -9986,41 +10021,6 @@
       "featured": false,
       "summary": "MuEvo evolves multi-heuristic ensembles with reversible component management and LLM-driven co-evolution under ensemble-level feedback.",
       "body_html": "<h2>Why it matters</h2>\n<p>Most LLM-based automatic heuristic design methods optimize one heuristic at a time. That does not match algorithm frameworks whose behavior comes from several interacting components: a component that looks weak early can become useful later, and independently improved components can still form a weak ensemble.</p>\n<p>MuEvo treats the ensemble, rather than an isolated heuristic, as the design object. Its experiments cover both controller-mediated selection hyper-heuristics and functionally differentiated components in ant colony optimization.</p>\n<p><img src=\"paper-assets/muevo/images/limitations.png\" alt=\"Why fixed pre-search and independent evolution fail\" /></p>\n<p><em>Figure 2. Fixed pre-search can miss late-potential components, while independent evolution ignores inter-component dependencies. Source: Lv et al., “MuEvo,” Figure 2, <a href=\"https://arxiv.org/abs/2608.03636\">arXiv:2608.03636</a>.</em></p>\n<h2>Core method</h2>\n<p>MuEvo keeps the reflective LLM-evolution loop used by ReEvo—candidate programs are generated, reflected on, and refined through LLM-guided crossover and mutation—then adds two mechanisms for the multi-component setting:</p>\n<ul>\n<li><strong>Dynamic Component Management:</strong> every valid component is briefly probed and placed in a reversible active/inactive lifecycle. Later ensemble feedback can reactivate a component that was underestimated during initialization.</li>\n<li><strong>LLM-Driven Co-Evolution:</strong> component populations are evolved with multi-ensemble evaluation, cross-component information sharing, relation-guided pair evolution, and adaptive budget allocation.</li>\n</ul>\n<p>Each candidate component is evaluated in several collaboration contexts, including the current best ensemble and diverse historical ensembles. This makes selection sensitive to context-dependent improvements, synergy, redundancy, and conflict.</p>\n<p><img src=\"paper-assets/muevo/images/overview.png\" alt=\"MuEvo overview\" /></p>\n<p><em>Figure 3. MuEvo’s reversible lifecycle and ensemble-aware co-evolution loop. Source: Lv et al., “MuEvo,” Figure 3, <a href=\"https://arxiv.org/abs/2608.03636\">arXiv:2608.03636</a>.</em></p>\n<h2>Contributions</h2>\n<ul>\n<li>A formulation of multi-heuristic LLM-AAD that optimizes an ordered ensemble of compatible components.</li>\n<li>A reversible component lifecycle that avoids one-shot top-<em>k</em> pre-selection.</li>\n<li>Ensemble-aware co-evolution with relation memory and adaptive allocation of evaluation budget.</li>\n<li>Evaluation across four combinatorial-optimization domains, two multi-component frameworks, and multiple LLM backbones.</li>\n</ul>\n<h2>Evidence</h2>\n<p>The paper evaluates MuEvo on selection hyper-heuristics and componentized ant colony optimization across TSP, CVRP, online bin packing, and flow-shop scheduling. It reports lower cost or optimality gap than human-designed defaults and strong LLM-AAD extensions on most datasets.</p>\n<p><img src=\"paper-assets/muevo/images/results.png\" alt=\"MuEvo results across four domains\" /></p>\n<p><em>Tables 1–2. Performance across four problem domains and two multi-component frameworks. Lower cost/gap is better. Source: Lv et al., “MuEvo,” Tables 1–2, <a href=\"https://arxiv.org/abs/2608.03636\">arXiv:2608.03636</a>.</em></p>\n<p><img src=\"paper-assets/muevo/images/ablation.png\" alt=\"MuEvo ablation results\" /></p>\n<p><em>Figure 4 and Tables 3–4. Cross-controller generalization, ablations, and backbone sensitivity. Source: Lv et al., “MuEvo,” Figure 4 and Tables 3–4, <a href=\"https://arxiv.org/abs/2608.03636\">arXiv:2608.03636</a>.</em></p>\n<h2>Strengths and limitations</h2>\n<p>MuEvo directly addresses the credit-assignment problem created by interacting heuristics and remains effective for both a high-level controller with a peer pool and a workflow with structured component dependencies. Its main cost is additional ensemble evaluations: the method must measure component changes in several contexts, and the search budget is still substantial.</p>\n<h2>What to improve</h2>\n<p>Future work could learn a cheaper surrogate for context-dependent component value, make the collaboration contexts adaptive, and expose a principled cost-quality trade-off for ensemble size and evaluation budget. It would also be useful to test transfer to unseen component positions and to compare against more general multicomponent program-evolution frameworks.</p>\n<h2>Connections</h2>\n<p>MuEvo extends ReEvo's reflective search loop to a multi-heuristic setting. It is also related to EoH-S through the shift from a single heuristic to a set, while adding component dependencies and reversible selection. Compared with Evolved-ALNS and SCOE, MuEvo emphasizes ensemble-level credit assignment and lifecycle management rather than a fixed ALNS decomposition or one scheduling-specific operator ensemble.</p>\n"
-    },
-    {
-      "id": "agonalpha",
-      "short_title": "AgonAlpha",
-      "title": "AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search",
-      "authors": [
-        "Weicheng Ye",
-        "Youran Sun",
-        "Xingyu Ren",
-        "Shunyao Yu",
-        "Chugang Yi",
-        "Haizhao Yang"
-      ],
-      "year": 2026,
-      "date": "2026-08-11",
-      "venue": "NeurIPS 2026 Workshop (Agenthon)",
-      "paper_url": "https://arxiv.org/pdf/2608.11250",
-      "code_url": "https://github.com/AutoResearch-Factory/AgonAlpha",
-      "institutions": [
-        "cuhk",
-        "university-of-maryland"
-      ],
-      "primary_dimension": "search",
-      "dimensions": [
-        "search",
-        "feedback",
-        "design-object"
-      ],
-      "problems": [
-        "Alpha Discovery",
-        "Quantitative Finance"
-      ],
-      "featured": false,
-      "summary": "AgonAlpha combines verified artifact search, a fresh-context adversarial reviewer with re-execution and veto authority, and pending-aware parallel budget allocation for autonomous alpha discovery.",
-      "body_html": "<h2>Why it matters</h2>\n<p>Autonomous alpha discovery requires searching large spaces of candidate formulas while rejecting overfitting and invalid backtests. Keeping only winning scores hides failed checks and wastes parallel compute on duplicate branches.</p>\n<h2>Core method</h2>\n<p>AgonAlpha pairs minimal prompt roles (two roles, 101 lines of prompt) with verified artifact search. Each candidate alpha carries execution logs and evaluation artifacts. A fresh-context adversarial reviewer reruns key checks and can veto weak candidates. Ten concurrent workers validate candidates under pending-aware parallel budget allocation.</p>\n<h2>Contributions</h2>\n<ul>\n<li>Combines verified artifact search, an adversarial reviewer with re-execution and veto authority, and pending-aware parallel budget allocation.</li>\n<li>Keeps the prompt footprint small (two roles, 101 lines).</li>\n<li>Reports full public evidence chains for submitted alphas.</li>\n</ul>\n<h2>Evaluation</h2>\n<p>Across five users and six model backends on WorldQuant BRAIN, 60 submissions produced 17 SPECTACULAR alphas, with Fitness up to 9.50 and Sharpe up to 3.48.</p>\n<h2>Connections</h2>\n<p><a href=\"../autosr/index.md\">AutoSR</a> uses a related proposer and reviewer search loop with pending-aware parallel allocation for symbolic regression equations. Both systems run verified search with a separate reviewer role, applied to different design objects (alpha formulas and scientific equations).</p>\n"
     },
     {
       "id": "atlas",
