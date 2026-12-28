@@ -2876,3 +2876,11 @@ relations:
       AutoNumerics generates complete classical PDE solvers from natural-language descriptions.
       The PDE meta-solver system cites it and instead searches preconditioned linear-solver
       configurations around pretrained neural components under six measured objectives.
+  - from: agonalpha
+    to: autosr
+    type: concurrent-work
+    dimension: design-object
+    description: >-
+      Both systems pair verified artifact search with a separate reviewer role and pending-aware
+      parallel allocation. AgonAlpha applies this loop to quantitative alpha discovery on
+      WorldQuant BRAIN, while AutoSR applies it to symbolic regression equations.
